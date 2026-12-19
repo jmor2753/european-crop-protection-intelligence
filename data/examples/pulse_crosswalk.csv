@@ -1,0 +1,13 @@
+source_system,country_code,source_code,target_code,valid_from,valid_to,relation,review_status,evidence
+EUROSTAT,DE,P9000,P9100,2024,2024,broader,reviewed,Archived Eurostat code and label; demonstrator only: broad category contains multiple crops; do not split
+EUROSTAT,DE,P9100,P9100,2025,2025,exact,reviewed,Archived Eurostat code and label; demonstrator only: same code identity within Eurostat
+EUROSTAT,DE,P9200,P9200,2025,2025,exact,reviewed,Archived Eurostat code and label; demonstrator only: same code identity within Eurostat
+EUROSTAT,ES,P9000,P9100,2024,2024,broader,reviewed,Archived Eurostat code and label; demonstrator only: broad category contains multiple crops; do not split
+EUROSTAT,ES,P9100,P9100,2025,2025,exact,reviewed,Archived Eurostat code and label; demonstrator only: same code identity within Eurostat
+EUROSTAT,ES,P9200,P9200,2025,2025,exact,reviewed,Archived Eurostat code and label; demonstrator only: same code identity within Eurostat
+EUROSTAT,FR,P9000,P9100,2024,2024,broader,reviewed,Archived Eurostat code and label; demonstrator only: broad category contains multiple crops; do not split
+EUROSTAT,FR,P9100,P9100,2025,2025,exact,reviewed,Archived Eurostat code and label; demonstrator only: same code identity within Eurostat
+EUROSTAT,FR,P9200,P9200,2025,2025,exact,reviewed,Archived Eurostat code and label; demonstrator only: same code identity within Eurostat
+EUROSTAT,IT,P9000,P9100,2024,2024,broader,reviewed,Archived Eurostat code and label; demonstrator only: broad category contains multiple crops; do not split
+EUROSTAT,IT,P9100,P9100,2025,2025,exact,reviewed,Archived Eurostat code and label; demonstrator only: same code identity within Eurostat
+EUROSTAT,IT,P9200,P9200,2025,2025,exact,reviewed,Archived Eurostat code and label; demonstrator only: same code identity within Eurostat

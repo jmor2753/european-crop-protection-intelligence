@@ -1,0 +1,33 @@
+# Run locally from repository root: Rscript tests/validate_v2.R
+source("R/model.R");source("R/harmonise.R");source("R/report.R")
+d<-read.csv("data/derived/crop_observations.csv",na.strings="")
+sales<-read.csv("data/derived/pesticide_sales.csv",na.strings="")
+cov<-read.csv("data/derived/crop_coverage.csv",na.strings="")
+bridge<-read.csv("data/derived/pulse_classification_check.csv",na.strings="")
+for(strict in c(FALSE,TRUE)){
+ m<-priority_model(d,strict=strict)
+ ref<-read.csv(file.path("data/derived",if(strict)"priority_reference_strict.csv"else"priority_reference_default.csv"))
+ compare<-merge(m$ranked,ref,by="code",suffixes=c("_r","_py"))
+ stopifnot(nrow(compare)==nrow(m$ranked),nrow(compare)==nrow(ref))
+ for(k in c("score","rank","best_rank","worst_rank","top3_scenarios_pct","paired","annual_growth_pct"))
+  stopifnot(max(abs(compare[[paste0(k,"_r")]]-compare[[paste0(k,"_py")]]))<1e-7)
+}
+o<-read_upload("data/examples/pulse_observations.csv");cw<-read_upload("data/examples/pulse_crosswalk.csv")
+target<-unique(c(d$crop_code,bridge$crop_code));geo<-unique(d$country_code)
+h<-harmonise(o,cw,target,geo)
+stopifnot(nrow(h$accepted)==8,nrow(h$exceptions)==4,all(h$exceptions$mapping_status=="not_exact_broader"),
+          sum(h$accepted$area_state=="reported_small")==2,
+          all(is.na(h$exceptions$area_ha)))
+z<-harmonise(rbind(o,o[2,]),cw,target,geo)
+stopifnot(sum(z$audit$mapping_status=="target_collision_review")==2)
+z<-harmonise(o,rbind(cw,cw[2,]),target,geo)
+stopifnot(sum(z$audit$mapping_status=="ambiguous_mapping")==1)
+z<-o;z$area[2]<-"";stopifnot(any(harmonise(z,cw,target,geo)$audit$mapping_status=="missing_source_area"))
+z<-o;z$area[2]<-"-4";stopifnot(any(harmonise(z,cw,target,geo)$audit$mapping_status=="invalid_area"))
+z<-o;z$year[2]<-"2024";stopifnot(any(harmonise(z,cw,target,geo)$audit$mapping_status=="no_mapping"))
+stopifnot(escape_html("<script>")=="&lt;script&gt;")
+f<-tempfile(fileext=".html")
+build_report(f,subset(d,crop_code=="V2600"&year==2024&measure=="area"),subset(cov,crop_code=="V2600"&measure=="area"),priority_model(d),priority_model(d,strict=TRUE),bridge,h,subset(sales,country_code=="FR"&category_code=="TOTAL"))
+txt<-paste(readLines(f),collapse="")
+stopifnot(grepl("Dr Juliano Morimoto",txt,fixed=TRUE),grepl("Blueberries",txt,fixed=TRUE),grepl("Print / Save as PDF",txt,fixed=TRUE),grepl("No EUMUDA data",txt,fixed=TRUE))
+cat("R priority parity, mapping exceptions, report generation, and escaped text passed.\n")

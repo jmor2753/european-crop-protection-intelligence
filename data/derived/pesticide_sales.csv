@@ -1,0 +1,1891 @@
+country_code,country,year,category_code,category,value_kg,flag,state
+AT,Austria,2015,TOTAL,Total,3777617,,reported
+AT,Austria,2015,F,Fungicides and bactericides,2130973,,reported
+AT,Austria,2015,H,"Herbicides, haulm destructors and moss killers",1317219,,reported
+AT,Austria,2015,I,Insecticides and acaricides,195649,,reported
+AT,Austria,2015,M,Molluscicides,21214,,reported
+AT,Austria,2015,PGR,Plant growth regulators,68722,,reported
+AT,Austria,2015,ZR,Other plant protection products,43840,,reported
+AT,Austria,2016,TOTAL,Total,4361487,,reported
+AT,Austria,2016,F,Fungicides and bactericides,2006542,,reported
+AT,Austria,2016,H,"Herbicides, haulm destructors and moss killers",1281493,,reported
+AT,Austria,2016,I,Insecticides and acaricides,936405,,reported
+AT,Austria,2016,M,Molluscicides,10679,,reported
+AT,Austria,2016,PGR,Plant growth regulators,77889,,reported
+AT,Austria,2016,ZR,Other plant protection products,48479,,reported
+AT,Austria,2017,TOTAL,Total,4624882,,reported
+AT,Austria,2017,F,Fungicides and bactericides,1991638,,reported
+AT,Austria,2017,H,"Herbicides, haulm destructors and moss killers",1296943,,reported
+AT,Austria,2017,I,Insecticides and acaricides,1185853,,reported
+AT,Austria,2017,M,Molluscicides,7587,,reported
+AT,Austria,2017,PGR,Plant growth regulators,81701,,reported
+AT,Austria,2017,ZR,Other plant protection products,61160,,reported
+AT,Austria,2018,TOTAL,Total,5279544,,reported
+AT,Austria,2018,F,Fungicides and bactericides,2268659,,reported
+AT,Austria,2018,H,"Herbicides, haulm destructors and moss killers",1276929,,reported
+AT,Austria,2018,I,Insecticides and acaricides,1568970,,reported
+AT,Austria,2018,M,Molluscicides,5926,,reported
+AT,Austria,2018,PGR,Plant growth regulators,84312,,reported
+AT,Austria,2018,ZR,Other plant protection products,74748,,reported
+AT,Austria,2019,TOTAL,Total,4954458,,reported
+AT,Austria,2019,F,Fungicides and bactericides,2068059,,reported
+AT,Austria,2019,H,"Herbicides, haulm destructors and moss killers",1150741,,reported
+AT,Austria,2019,I,Insecticides and acaricides,1612713,,reported
+AT,Austria,2019,M,Molluscicides,5210,,reported
+AT,Austria,2019,PGR,Plant growth regulators,63209,,reported
+AT,Austria,2019,ZR,Other plant protection products,54526,,reported
+AT,Austria,2020,TOTAL,Total,5566034,,reported
+AT,Austria,2020,F,Fungicides and bactericides,1931277,,reported
+AT,Austria,2020,H,"Herbicides, haulm destructors and moss killers",1152793,,reported
+AT,Austria,2020,I,Insecticides and acaricides,2362720,,reported
+AT,Austria,2020,M,Molluscicides,8518,,reported
+AT,Austria,2020,PGR,Plant growth regulators,46042,,reported
+AT,Austria,2020,ZR,Other plant protection products,64684,,reported
+AT,Austria,2021,TOTAL,Total,5790560,,reported
+AT,Austria,2021,F,Fungicides and bactericides,2004634,,reported
+AT,Austria,2021,H,"Herbicides, haulm destructors and moss killers",1154449,,reported
+AT,Austria,2021,I,Insecticides and acaricides,2503216,,reported
+AT,Austria,2021,M,Molluscicides,10016,,reported
+AT,Austria,2021,PGR,Plant growth regulators,52037,,reported
+AT,Austria,2021,ZR,Other plant protection products,66208,,reported
+AT,Austria,2022,TOTAL,Total,6068732,,reported
+AT,Austria,2022,F,Fungicides and bactericides,2426608,,reported
+AT,Austria,2022,H,"Herbicides, haulm destructors and moss killers",1236984,,reported
+AT,Austria,2022,I,Insecticides and acaricides,2257540,,reported
+AT,Austria,2022,M,Molluscicides,8589,,reported
+AT,Austria,2022,PGR,Plant growth regulators,66757,,reported
+AT,Austria,2022,ZR,Other plant protection products,72254,,reported
+AT,Austria,2023,TOTAL,Total,5251424,,reported
+AT,Austria,2023,F,Fungicides and bactericides,1719416,,reported
+AT,Austria,2023,H,"Herbicides, haulm destructors and moss killers",1162645,,reported
+AT,Austria,2023,I,Insecticides and acaricides,2246930,,reported
+AT,Austria,2023,M,Molluscicides,7586,,reported
+AT,Austria,2023,PGR,Plant growth regulators,53624,,reported
+AT,Austria,2023,ZR,Other plant protection products,61223,,reported
+AT,Austria,2024,TOTAL,Total,5232472,,reported
+AT,Austria,2024,F,Fungicides and bactericides,1874515,,reported
+AT,Austria,2024,H,"Herbicides, haulm destructors and moss killers",1014967,,reported
+AT,Austria,2024,I,Insecticides and acaricides,2221356,,reported
+AT,Austria,2024,M,Molluscicides,12007,,reported
+AT,Austria,2024,PGR,Plant growth regulators,55015,,reported
+AT,Austria,2024,ZR,Other plant protection products,54612,,reported
+BE,Belgium,2015,TOTAL,Total,6487342,,reported
+BE,Belgium,2015,F,Fungicides and bactericides,2642594,,reported
+BE,Belgium,2015,H,"Herbicides, haulm destructors and moss killers",2390605,,reported
+BE,Belgium,2015,I,Insecticides and acaricides,559937,,reported
+BE,Belgium,2015,M,Molluscicides,27087,,reported
+BE,Belgium,2015,PGR,Plant growth regulators,292610,,reported
+BE,Belgium,2015,ZR,Other plant protection products,574511,,reported
+BE,Belgium,2016,TOTAL,Total,6570911,,reported
+BE,Belgium,2016,F,Fungicides and bactericides,2908669,,reported
+BE,Belgium,2016,H,"Herbicides, haulm destructors and moss killers",2257756,,reported
+BE,Belgium,2016,I,Insecticides and acaricides,527663,,reported
+BE,Belgium,2016,M,Molluscicides,20239,,reported
+BE,Belgium,2016,PGR,Plant growth regulators,335506,,reported
+BE,Belgium,2016,ZR,Other plant protection products,521077,,reported
+BE,Belgium,2017,TOTAL,Total,6267771,,reported
+BE,Belgium,2017,F,Fungicides and bactericides,2530828,,reported
+BE,Belgium,2017,H,"Herbicides, haulm destructors and moss killers",2352453,,reported
+BE,Belgium,2017,I,Insecticides and acaricides,584308,,reported
+BE,Belgium,2017,M,Molluscicides,19113,,reported
+BE,Belgium,2017,PGR,Plant growth regulators,355179,,reported
+BE,Belgium,2017,ZR,Other plant protection products,425890,,reported
+BE,Belgium,2018,TOTAL,Total,6362570,,reported
+BE,Belgium,2018,F,Fungicides and bactericides,2487612,,reported
+BE,Belgium,2018,H,"Herbicides, haulm destructors and moss killers",2646338,,reported
+BE,Belgium,2018,I,Insecticides and acaricides,507788,,reported
+BE,Belgium,2018,M,Molluscicides,15603,,reported
+BE,Belgium,2018,PGR,Plant growth regulators,275588,,reported
+BE,Belgium,2018,ZR,Other plant protection products,429641,,reported
+BE,Belgium,2019,TOTAL,Total,5949927,,reported
+BE,Belgium,2019,F,Fungicides and bactericides,2469631,,reported
+BE,Belgium,2019,H,"Herbicides, haulm destructors and moss killers",2330302,,reported
+BE,Belgium,2019,I,Insecticides and acaricides,417383,,reported
+BE,Belgium,2019,M,Molluscicides,10276,,reported
+BE,Belgium,2019,PGR,Plant growth regulators,312507,,reported
+BE,Belgium,2019,ZR,Other plant protection products,409827,,reported
+BE,Belgium,2020,TOTAL,Total,5676825,,reported
+BE,Belgium,2020,F,Fungicides and bactericides,2226544,,reported
+BE,Belgium,2020,H,"Herbicides, haulm destructors and moss killers",1943543,,reported
+BE,Belgium,2020,I,Insecticides and acaricides,648348,,reported
+BE,Belgium,2020,M,Molluscicides,4468,,reported
+BE,Belgium,2020,PGR,Plant growth regulators,483431,,reported
+BE,Belgium,2020,ZR,Other plant protection products,370491,,reported
+BE,Belgium,2021,TOTAL,Total,5866179,,reported
+BE,Belgium,2021,F,Fungicides and bactericides,1998880,,reported
+BE,Belgium,2021,H,"Herbicides, haulm destructors and moss killers",2455806,,reported
+BE,Belgium,2021,I,Insecticides and acaricides,664373,,reported
+BE,Belgium,2021,M,Molluscicides,17123,,reported
+BE,Belgium,2021,PGR,Plant growth regulators,440196,,reported
+BE,Belgium,2021,ZR,Other plant protection products,289802,,reported
+BE,Belgium,2022,TOTAL,Total,5190426,,reported
+BE,Belgium,2022,F,Fungicides and bactericides,1686229,,reported
+BE,Belgium,2022,H,"Herbicides, haulm destructors and moss killers",2277231,,reported
+BE,Belgium,2022,I,Insecticides and acaricides,560777,,reported
+BE,Belgium,2022,M,Molluscicides,16613,,reported
+BE,Belgium,2022,PGR,Plant growth regulators,368117,,reported
+BE,Belgium,2022,ZR,Other plant protection products,281459,,reported
+BE,Belgium,2023,TOTAL,Total,4801173,,reported
+BE,Belgium,2023,F,Fungicides and bactericides,1501711,,reported
+BE,Belgium,2023,H,"Herbicides, haulm destructors and moss killers",2194544,,reported
+BE,Belgium,2023,I,Insecticides and acaricides,452995,,reported
+BE,Belgium,2023,M,Molluscicides,12065,,reported
+BE,Belgium,2023,PGR,Plant growth regulators,378991,,reported
+BE,Belgium,2023,ZR,Other plant protection products,260866,,reported
+BE,Belgium,2024,TOTAL,Total,5518527,,reported
+BE,Belgium,2024,F,Fungicides and bactericides,2325408,,reported
+BE,Belgium,2024,H,"Herbicides, haulm destructors and moss killers",1964250,,reported
+BE,Belgium,2024,I,Insecticides and acaricides,527103,,reported
+BE,Belgium,2024,M,Molluscicides,36324,,reported
+BE,Belgium,2024,PGR,Plant growth regulators,405313,,reported
+BE,Belgium,2024,ZR,Other plant protection products,260129,,reported
+BG,Bulgaria,2015,TOTAL,Total,,,missing_unflagged
+BG,Bulgaria,2015,F,Fungicides and bactericides,619022,d,reported
+BG,Bulgaria,2015,H,"Herbicides, haulm destructors and moss killers",636209,d,reported
+BG,Bulgaria,2015,I,Insecticides and acaricides,286100,d,reported
+BG,Bulgaria,2015,M,Molluscicides,320,d,reported
+BG,Bulgaria,2015,PGR,Plant growth regulators,280,d,reported
+BG,Bulgaria,2015,ZR,Other plant protection products,,,missing_unflagged
+BG,Bulgaria,2016,TOTAL,Total,,|C,missing_flagged
+BG,Bulgaria,2016,F,Fungicides and bactericides,1048879,,reported
+BG,Bulgaria,2016,H,"Herbicides, haulm destructors and moss killers",2007428,,reported
+BG,Bulgaria,2016,I,Insecticides and acaricides,702831,,reported
+BG,Bulgaria,2016,M,Molluscicides,,,missing_unflagged
+BG,Bulgaria,2016,PGR,Plant growth regulators,,,missing_unflagged
+BG,Bulgaria,2016,ZR,Other plant protection products,,|C,missing_flagged
+BG,Bulgaria,2017,TOTAL,Total,,|C,missing_flagged
+BG,Bulgaria,2017,F,Fungicides and bactericides,1287452,,reported
+BG,Bulgaria,2017,H,"Herbicides, haulm destructors and moss killers",1698979,,reported
+BG,Bulgaria,2017,I,Insecticides and acaricides,373564,,reported
+BG,Bulgaria,2017,M,Molluscicides,,,missing_unflagged
+BG,Bulgaria,2017,PGR,Plant growth regulators,23042,,reported
+BG,Bulgaria,2017,ZR,Other plant protection products,,|C,missing_flagged
+BG,Bulgaria,2018,TOTAL,Total,,|C,missing_flagged
+BG,Bulgaria,2018,F,Fungicides and bactericides,1798029,,reported
+BG,Bulgaria,2018,H,"Herbicides, haulm destructors and moss killers",2606572,,reported
+BG,Bulgaria,2018,I,Insecticides and acaricides,596356,,reported
+BG,Bulgaria,2018,M,Molluscicides,,|C,missing_flagged
+BG,Bulgaria,2018,PGR,Plant growth regulators,17950,,reported
+BG,Bulgaria,2018,ZR,Other plant protection products,25145,,reported
+BG,Bulgaria,2019,TOTAL,Total,,|C,missing_flagged
+BG,Bulgaria,2019,F,Fungicides and bactericides,1578538,,reported
+BG,Bulgaria,2019,H,"Herbicides, haulm destructors and moss killers",4340168,,reported
+BG,Bulgaria,2019,I,Insecticides and acaricides,727307,,reported
+BG,Bulgaria,2019,M,Molluscicides,,|C,missing_flagged
+BG,Bulgaria,2019,PGR,Plant growth regulators,10190,,reported
+BG,Bulgaria,2019,ZR,Other plant protection products,3794,,reported
+BG,Bulgaria,2020,TOTAL,Total,,|C,missing_flagged
+BG,Bulgaria,2020,F,Fungicides and bactericides,1697663,,reported
+BG,Bulgaria,2020,H,"Herbicides, haulm destructors and moss killers",1987695,,reported
+BG,Bulgaria,2020,I,Insecticides and acaricides,502890,,reported
+BG,Bulgaria,2020,M,Molluscicides,,|C,missing_flagged
+BG,Bulgaria,2020,PGR,Plant growth regulators,8585,,reported
+BG,Bulgaria,2020,ZR,Other plant protection products,19143,,reported
+BG,Bulgaria,2021,TOTAL,Total,4481577,,reported
+BG,Bulgaria,2021,F,Fungicides and bactericides,1634147,,reported
+BG,Bulgaria,2021,H,"Herbicides, haulm destructors and moss killers",2451071,,reported
+BG,Bulgaria,2021,I,Insecticides and acaricides,342119,,reported
+BG,Bulgaria,2021,M,Molluscicides,,|C,missing_flagged
+BG,Bulgaria,2021,PGR,Plant growth regulators,9553,,reported
+BG,Bulgaria,2021,ZR,Other plant protection products,,|C,missing_flagged
+BG,Bulgaria,2022,TOTAL,Total,4384645,,reported
+BG,Bulgaria,2022,F,Fungicides and bactericides,1540902,,reported
+BG,Bulgaria,2022,H,"Herbicides, haulm destructors and moss killers",2513399,,reported
+BG,Bulgaria,2022,I,Insecticides and acaricides,311594,,reported
+BG,Bulgaria,2022,M,Molluscicides,,|C,missing_flagged
+BG,Bulgaria,2022,PGR,Plant growth regulators,12715,,reported
+BG,Bulgaria,2022,ZR,Other plant protection products,,|C,missing_flagged
+BG,Bulgaria,2023,TOTAL,Total,3429789,,reported
+BG,Bulgaria,2023,F,Fungicides and bactericides,1223656,,reported
+BG,Bulgaria,2023,H,"Herbicides, haulm destructors and moss killers",1955118,,reported
+BG,Bulgaria,2023,I,Insecticides and acaricides,216115,,reported
+BG,Bulgaria,2023,M,Molluscicides,,|C,missing_flagged
+BG,Bulgaria,2023,PGR,Plant growth regulators,,|C,missing_flagged
+BG,Bulgaria,2023,ZR,Other plant protection products,,|C,missing_flagged
+BG,Bulgaria,2024,TOTAL,Total,3646856,,reported
+BG,Bulgaria,2024,F,Fungicides and bactericides,1082955,,reported
+BG,Bulgaria,2024,H,"Herbicides, haulm destructors and moss killers",2248418,,reported
+BG,Bulgaria,2024,I,Insecticides and acaricides,298722,,reported
+BG,Bulgaria,2024,M,Molluscicides,2590,,reported
+BG,Bulgaria,2024,PGR,Plant growth regulators,11339,,reported
+BG,Bulgaria,2024,ZR,Other plant protection products,2832,,reported
+HR,Croatia,2015,TOTAL,Total,2310932,,reported
+HR,Croatia,2015,F,Fungicides and bactericides,1315186,,reported
+HR,Croatia,2015,H,"Herbicides, haulm destructors and moss killers",820899,,reported
+HR,Croatia,2015,I,Insecticides and acaricides,139198,,reported
+HR,Croatia,2015,M,Molluscicides,5848,,reported
+HR,Croatia,2015,PGR,Plant growth regulators,25789,,reported
+HR,Croatia,2015,ZR,Other plant protection products,4012,,reported
+HR,Croatia,2016,TOTAL,Total,1861197,,reported
+HR,Croatia,2016,F,Fungicides and bactericides,932012,,reported
+HR,Croatia,2016,H,"Herbicides, haulm destructors and moss killers",742557,,reported
+HR,Croatia,2016,I,Insecticides and acaricides,134603,,reported
+HR,Croatia,2016,M,Molluscicides,4533,,reported
+HR,Croatia,2016,PGR,Plant growth regulators,42756,,reported
+HR,Croatia,2016,ZR,Other plant protection products,4736,,reported
+HR,Croatia,2017,TOTAL,Total,1577407,,reported
+HR,Croatia,2017,F,Fungicides and bactericides,727129,,reported
+HR,Croatia,2017,H,"Herbicides, haulm destructors and moss killers",668739,,reported
+HR,Croatia,2017,I,Insecticides and acaricides,115247,,reported
+HR,Croatia,2017,M,Molluscicides,1596,,reported
+HR,Croatia,2017,PGR,Plant growth regulators,58494,,reported
+HR,Croatia,2017,ZR,Other plant protection products,6202,,reported
+HR,Croatia,2018,TOTAL,Total,1697664,,reported
+HR,Croatia,2018,F,Fungicides and bactericides,767227,,reported
+HR,Croatia,2018,H,"Herbicides, haulm destructors and moss killers",717673,,reported
+HR,Croatia,2018,I,Insecticides and acaricides,126562,,reported
+HR,Croatia,2018,M,Molluscicides,1959,,reported
+HR,Croatia,2018,PGR,Plant growth regulators,79869,,reported
+HR,Croatia,2018,ZR,Other plant protection products,4374,,reported
+HR,Croatia,2019,TOTAL,Total,1563806,,reported
+HR,Croatia,2019,F,Fungicides and bactericides,656073,,reported
+HR,Croatia,2019,H,"Herbicides, haulm destructors and moss killers",699638,,reported
+HR,Croatia,2019,I,Insecticides and acaricides,122342,,reported
+HR,Croatia,2019,M,Molluscicides,1912,,reported
+HR,Croatia,2019,PGR,Plant growth regulators,79726,,reported
+HR,Croatia,2019,ZR,Other plant protection products,4115,,reported
+HR,Croatia,2020,TOTAL,Total,1655091,,reported
+HR,Croatia,2020,F,Fungicides and bactericides,700973,,reported
+HR,Croatia,2020,H,"Herbicides, haulm destructors and moss killers",729914,,reported
+HR,Croatia,2020,I,Insecticides and acaricides,119186,,reported
+HR,Croatia,2020,M,Molluscicides,3280,,reported
+HR,Croatia,2020,PGR,Plant growth regulators,93437,,reported
+HR,Croatia,2020,ZR,Other plant protection products,8301,,reported
+HR,Croatia,2021,TOTAL,Total,1469654,,reported
+HR,Croatia,2021,F,Fungicides and bactericides,583198,,reported
+HR,Croatia,2021,H,"Herbicides, haulm destructors and moss killers",713493,,reported
+HR,Croatia,2021,I,Insecticides and acaricides,76027,,reported
+HR,Croatia,2021,M,Molluscicides,2797,,reported
+HR,Croatia,2021,PGR,Plant growth regulators,88893,,reported
+HR,Croatia,2021,ZR,Other plant protection products,5247,,reported
+HR,Croatia,2022,TOTAL,Total,1507667,,reported
+HR,Croatia,2022,F,Fungicides and bactericides,604402,,reported
+HR,Croatia,2022,H,"Herbicides, haulm destructors and moss killers",718384,,reported
+HR,Croatia,2022,I,Insecticides and acaricides,91067,,reported
+HR,Croatia,2022,M,Molluscicides,2085,,reported
+HR,Croatia,2022,PGR,Plant growth regulators,82228,,reported
+HR,Croatia,2022,ZR,Other plant protection products,9501,,reported
+HR,Croatia,2023,TOTAL,Total,1224403,,reported
+HR,Croatia,2023,F,Fungicides and bactericides,605200,,reported
+HR,Croatia,2023,H,"Herbicides, haulm destructors and moss killers",526252,,reported
+HR,Croatia,2023,I,Insecticides and acaricides,54047,,reported
+HR,Croatia,2023,M,Molluscicides,3610,,reported
+HR,Croatia,2023,PGR,Plant growth regulators,21629,,reported
+HR,Croatia,2023,ZR,Other plant protection products,13665,,reported
+HR,Croatia,2024,TOTAL,Total,1599755,b,reported
+HR,Croatia,2024,F,Fungicides and bactericides,754237,b,reported
+HR,Croatia,2024,H,"Herbicides, haulm destructors and moss killers",729149,b,reported
+HR,Croatia,2024,I,Insecticides and acaricides,70515,b,reported
+HR,Croatia,2024,M,Molluscicides,5035,b,reported
+HR,Croatia,2024,PGR,Plant growth regulators,26499,b,reported
+HR,Croatia,2024,ZR,Other plant protection products,14321,b,reported
+CY,Cyprus,2015,TOTAL,Total,,|C,missing_flagged
+CY,Cyprus,2015,F,Fungicides and bactericides,781151,,reported
+CY,Cyprus,2015,H,"Herbicides, haulm destructors and moss killers",121756,,reported
+CY,Cyprus,2015,I,Insecticides and acaricides,103927,,reported
+CY,Cyprus,2015,M,Molluscicides,2414,,reported
+CY,Cyprus,2015,PGR,Plant growth regulators,223,,reported
+CY,Cyprus,2015,ZR,Other plant protection products,,|C,missing_flagged
+CY,Cyprus,2016,TOTAL,Total,,|C,missing_flagged
+CY,Cyprus,2016,F,Fungicides and bactericides,803815,,reported
+CY,Cyprus,2016,H,"Herbicides, haulm destructors and moss killers",157649,,reported
+CY,Cyprus,2016,I,Insecticides and acaricides,112985,,reported
+CY,Cyprus,2016,M,Molluscicides,1018,,reported
+CY,Cyprus,2016,PGR,Plant growth regulators,264,,reported
+CY,Cyprus,2016,ZR,Other plant protection products,,|C,missing_flagged
+CY,Cyprus,2017,TOTAL,Total,,|C,missing_flagged
+CY,Cyprus,2017,F,Fungicides and bactericides,817955,,reported
+CY,Cyprus,2017,H,"Herbicides, haulm destructors and moss killers",138932,,reported
+CY,Cyprus,2017,I,Insecticides and acaricides,124258,,reported
+CY,Cyprus,2017,M,Molluscicides,1114,,reported
+CY,Cyprus,2017,PGR,Plant growth regulators,132,,reported
+CY,Cyprus,2017,ZR,Other plant protection products,,|C,missing_flagged
+CY,Cyprus,2018,TOTAL,Total,1183607,,reported
+CY,Cyprus,2018,F,Fungicides and bactericides,823467,,reported
+CY,Cyprus,2018,H,"Herbicides, haulm destructors and moss killers",160580,,reported
+CY,Cyprus,2018,I,Insecticides and acaricides,151083,,reported
+CY,Cyprus,2018,M,Molluscicides,1691,,reported
+CY,Cyprus,2018,PGR,Plant growth regulators,269,,reported
+CY,Cyprus,2018,ZR,Other plant protection products,46517,,reported
+CY,Cyprus,2019,TOTAL,Total,1230773,,reported
+CY,Cyprus,2019,F,Fungicides and bactericides,867436,,reported
+CY,Cyprus,2019,H,"Herbicides, haulm destructors and moss killers",168342,,reported
+CY,Cyprus,2019,I,Insecticides and acaricides,134635,,reported
+CY,Cyprus,2019,M,Molluscicides,1618,,reported
+CY,Cyprus,2019,PGR,Plant growth regulators,401,,reported
+CY,Cyprus,2019,ZR,Other plant protection products,58341,,reported
+CY,Cyprus,2020,TOTAL,Total,1190578,,reported
+CY,Cyprus,2020,F,Fungicides and bactericides,862578,,reported
+CY,Cyprus,2020,H,"Herbicides, haulm destructors and moss killers",181319,,reported
+CY,Cyprus,2020,I,Insecticides and acaricides,91154,,reported
+CY,Cyprus,2020,M,Molluscicides,2439,,reported
+CY,Cyprus,2020,PGR,Plant growth regulators,762,,reported
+CY,Cyprus,2020,ZR,Other plant protection products,52326,,reported
+CY,Cyprus,2021,TOTAL,Total,1104019,,reported
+CY,Cyprus,2021,F,Fungicides and bactericides,735703,,reported
+CY,Cyprus,2021,H,"Herbicides, haulm destructors and moss killers",167753,,reported
+CY,Cyprus,2021,I,Insecticides and acaricides,124785,,reported
+CY,Cyprus,2021,M,Molluscicides,1202,,reported
+CY,Cyprus,2021,PGR,Plant growth regulators,2984,,reported
+CY,Cyprus,2021,ZR,Other plant protection products,71593,,reported
+CY,Cyprus,2022,TOTAL,Total,1009795,,reported
+CY,Cyprus,2022,F,Fungicides and bactericides,692542,,reported
+CY,Cyprus,2022,H,"Herbicides, haulm destructors and moss killers",160216,,reported
+CY,Cyprus,2022,I,Insecticides and acaricides,82850,,reported
+CY,Cyprus,2022,M,Molluscicides,1108,,reported
+CY,Cyprus,2022,PGR,Plant growth regulators,2458,,reported
+CY,Cyprus,2022,ZR,Other plant protection products,70619,,reported
+CY,Cyprus,2023,TOTAL,Total,825210,,reported
+CY,Cyprus,2023,F,Fungicides and bactericides,561365,,reported
+CY,Cyprus,2023,H,"Herbicides, haulm destructors and moss killers",132523,,reported
+CY,Cyprus,2023,I,Insecticides and acaricides,69357,,reported
+CY,Cyprus,2023,M,Molluscicides,1207,,reported
+CY,Cyprus,2023,PGR,Plant growth regulators,2533,,reported
+CY,Cyprus,2023,ZR,Other plant protection products,58226,,reported
+CY,Cyprus,2024,TOTAL,Total,952434,,reported
+CY,Cyprus,2024,F,Fungicides and bactericides,610514,,reported
+CY,Cyprus,2024,H,"Herbicides, haulm destructors and moss killers",173670,,reported
+CY,Cyprus,2024,I,Insecticides and acaricides,105404,,reported
+CY,Cyprus,2024,M,Molluscicides,1420,,reported
+CY,Cyprus,2024,PGR,Plant growth regulators,2731,,reported
+CY,Cyprus,2024,ZR,Other plant protection products,58695,,reported
+CZ,Czechia,2015,TOTAL,Total,6310835,,reported
+CZ,Czechia,2015,F,Fungicides and bactericides,2109337,,reported
+CZ,Czechia,2015,H,"Herbicides, haulm destructors and moss killers",2889375,,reported
+CZ,Czechia,2015,I,Insecticides and acaricides,336549,,reported
+CZ,Czechia,2015,M,Molluscicides,21129,,reported
+CZ,Czechia,2015,PGR,Plant growth regulators,582550,,reported
+CZ,Czechia,2015,ZR,Other plant protection products,371895,,reported
+CZ,Czechia,2016,TOTAL,Total,5942725,,reported
+CZ,Czechia,2016,F,Fungicides and bactericides,1785207,,reported
+CZ,Czechia,2016,H,"Herbicides, haulm destructors and moss killers",2892771,,reported
+CZ,Czechia,2016,I,Insecticides and acaricides,375294,,reported
+CZ,Czechia,2016,M,Molluscicides,11884,,reported
+CZ,Czechia,2016,PGR,Plant growth regulators,497603,,reported
+CZ,Czechia,2016,ZR,Other plant protection products,379966,,reported
+CZ,Czechia,2017,TOTAL,Total,5248376,,reported
+CZ,Czechia,2017,F,Fungicides and bactericides,1853685,,reported
+CZ,Czechia,2017,H,"Herbicides, haulm destructors and moss killers",2562124,,reported
+CZ,Czechia,2017,I,Insecticides and acaricides,174044,,reported
+CZ,Czechia,2017,M,Molluscicides,6782,,reported
+CZ,Czechia,2017,PGR,Plant growth regulators,360538,,reported
+CZ,Czechia,2017,ZR,Other plant protection products,291203,,reported
+CZ,Czechia,2018,TOTAL,Total,5178116,,reported
+CZ,Czechia,2018,F,Fungicides and bactericides,1755138,,reported
+CZ,Czechia,2018,H,"Herbicides, haulm destructors and moss killers",2572338,,reported
+CZ,Czechia,2018,I,Insecticides and acaricides,291603,,reported
+CZ,Czechia,2018,M,Molluscicides,7873,,reported
+CZ,Czechia,2018,PGR,Plant growth regulators,264554,,reported
+CZ,Czechia,2018,ZR,Other plant protection products,286610,,reported
+CZ,Czechia,2019,TOTAL,Total,5052758,,reported
+CZ,Czechia,2019,F,Fungicides and bactericides,1650880,,reported
+CZ,Czechia,2019,H,"Herbicides, haulm destructors and moss killers",2399082,,reported
+CZ,Czechia,2019,I,Insecticides and acaricides,307083,,reported
+CZ,Czechia,2019,M,Molluscicides,2667,,reported
+CZ,Czechia,2019,PGR,Plant growth regulators,435023,,reported
+CZ,Czechia,2019,ZR,Other plant protection products,258023,,reported
+CZ,Czechia,2020,TOTAL,Total,4359751,,reported
+CZ,Czechia,2020,F,Fungicides and bactericides,1544879,,reported
+CZ,Czechia,2020,H,"Herbicides, haulm destructors and moss killers",2002231,,reported
+CZ,Czechia,2020,I,Insecticides and acaricides,151212,,reported
+CZ,Czechia,2020,M,Molluscicides,4585,,reported
+CZ,Czechia,2020,PGR,Plant growth regulators,464510,,reported
+CZ,Czechia,2020,ZR,Other plant protection products,192334,,reported
+CZ,Czechia,2021,TOTAL,Total,4479836,,reported
+CZ,Czechia,2021,F,Fungicides and bactericides,1511483,,reported
+CZ,Czechia,2021,H,"Herbicides, haulm destructors and moss killers",2053903,,reported
+CZ,Czechia,2021,I,Insecticides and acaricides,91259,,reported
+CZ,Czechia,2021,M,Molluscicides,13043,,reported
+CZ,Czechia,2021,PGR,Plant growth regulators,605311,,reported
+CZ,Czechia,2021,ZR,Other plant protection products,204837,,reported
+CZ,Czechia,2022,TOTAL,Total,5542760,,reported
+CZ,Czechia,2022,F,Fungicides and bactericides,1418520,,reported
+CZ,Czechia,2022,H,"Herbicides, haulm destructors and moss killers",2769457,,reported
+CZ,Czechia,2022,I,Insecticides and acaricides,100553,,reported
+CZ,Czechia,2022,M,Molluscicides,15321,,reported
+CZ,Czechia,2022,PGR,Plant growth regulators,890470,,reported
+CZ,Czechia,2022,ZR,Other plant protection products,348439,,reported
+CZ,Czechia,2023,TOTAL,Total,4573363,,reported
+CZ,Czechia,2023,F,Fungicides and bactericides,1284124,,reported
+CZ,Czechia,2023,H,"Herbicides, haulm destructors and moss killers",2350195,,reported
+CZ,Czechia,2023,I,Insecticides and acaricides,95226,,reported
+CZ,Czechia,2023,M,Molluscicides,13478,,reported
+CZ,Czechia,2023,PGR,Plant growth regulators,425161,,reported
+CZ,Czechia,2023,ZR,Other plant protection products,405180,,reported
+CZ,Czechia,2024,TOTAL,Total,3952091,,reported
+CZ,Czechia,2024,F,Fungicides and bactericides,966876,,reported
+CZ,Czechia,2024,H,"Herbicides, haulm destructors and moss killers",2160921,,reported
+CZ,Czechia,2024,I,Insecticides and acaricides,95632,,reported
+CZ,Czechia,2024,M,Molluscicides,11470,,reported
+CZ,Czechia,2024,PGR,Plant growth regulators,485536,,reported
+CZ,Czechia,2024,ZR,Other plant protection products,231656,,reported
+DK,Denmark,2015,TOTAL,Total,2583747,,reported
+DK,Denmark,2015,F,Fungicides and bactericides,504012,,reported
+DK,Denmark,2015,H,"Herbicides, haulm destructors and moss killers",1903399,,reported
+DK,Denmark,2015,I,Insecticides and acaricides,41440,,reported
+DK,Denmark,2015,M,Molluscicides,9080,,reported
+DK,Denmark,2015,PGR,Plant growth regulators,122352,,reported
+DK,Denmark,2015,ZR,Other plant protection products,3464,,reported
+DK,Denmark,2016,TOTAL,Total,2586881,,reported
+DK,Denmark,2016,F,Fungicides and bactericides,406713,,reported
+DK,Denmark,2016,H,"Herbicides, haulm destructors and moss killers",1914299,,reported
+DK,Denmark,2016,I,Insecticides and acaricides,42063,,reported
+DK,Denmark,2016,M,Molluscicides,27334,,reported
+DK,Denmark,2016,PGR,Plant growth regulators,188171,,reported
+DK,Denmark,2016,ZR,Other plant protection products,8301,,reported
+DK,Denmark,2017,TOTAL,Total,2706105,,reported
+DK,Denmark,2017,F,Fungicides and bactericides,483731,,reported
+DK,Denmark,2017,H,"Herbicides, haulm destructors and moss killers",1953712,,reported
+DK,Denmark,2017,I,Insecticides and acaricides,44329,,reported
+DK,Denmark,2017,M,Molluscicides,13587,,reported
+DK,Denmark,2017,PGR,Plant growth regulators,209481,,reported
+DK,Denmark,2017,ZR,Other plant protection products,1265,,reported
+DK,Denmark,2018,TOTAL,Total,2646126,,reported
+DK,Denmark,2018,F,Fungicides and bactericides,438345,,reported
+DK,Denmark,2018,H,"Herbicides, haulm destructors and moss killers",2011748,,reported
+DK,Denmark,2018,I,Insecticides and acaricides,45541,,reported
+DK,Denmark,2018,M,Molluscicides,8855,,reported
+DK,Denmark,2018,PGR,Plant growth regulators,133650,,reported
+DK,Denmark,2018,ZR,Other plant protection products,7987,,reported
+DK,Denmark,2019,TOTAL,Total,2660866,,reported
+DK,Denmark,2019,F,Fungicides and bactericides,436363,,reported
+DK,Denmark,2019,H,"Herbicides, haulm destructors and moss killers",2025547,,reported
+DK,Denmark,2019,I,Insecticides and acaricides,57266,,reported
+DK,Denmark,2019,M,Molluscicides,2414,,reported
+DK,Denmark,2019,PGR,Plant growth regulators,130734,,reported
+DK,Denmark,2019,ZR,Other plant protection products,8542,,reported
+DK,Denmark,2020,TOTAL,Total,3167460,,reported
+DK,Denmark,2020,F,Fungicides and bactericides,502607,,reported
+DK,Denmark,2020,H,"Herbicides, haulm destructors and moss killers",2453588,,reported
+DK,Denmark,2020,I,Insecticides and acaricides,31612,,reported
+DK,Denmark,2020,M,Molluscicides,7448,,reported
+DK,Denmark,2020,PGR,Plant growth regulators,165398,,reported
+DK,Denmark,2020,ZR,Other plant protection products,6807,,reported
+DK,Denmark,2021,TOTAL,Total,2974529,,reported
+DK,Denmark,2021,F,Fungicides and bactericides,499475,,reported
+DK,Denmark,2021,H,"Herbicides, haulm destructors and moss killers",2253890,,reported
+DK,Denmark,2021,I,Insecticides and acaricides,36629,,reported
+DK,Denmark,2021,M,Molluscicides,23397,,reported
+DK,Denmark,2021,PGR,Plant growth regulators,153085,,reported
+DK,Denmark,2021,ZR,Other plant protection products,8054,,reported
+DK,Denmark,2022,TOTAL,Total,3256520,,reported
+DK,Denmark,2022,F,Fungicides and bactericides,525511,,reported
+DK,Denmark,2022,H,"Herbicides, haulm destructors and moss killers",2403873,,reported
+DK,Denmark,2022,I,Insecticides and acaricides,45857,,reported
+DK,Denmark,2022,M,Molluscicides,24301,,reported
+DK,Denmark,2022,PGR,Plant growth regulators,253623,,reported
+DK,Denmark,2022,ZR,Other plant protection products,3355,,reported
+DK,Denmark,2023,TOTAL,Total,3311047,,reported
+DK,Denmark,2023,F,Fungicides and bactericides,543763,,reported
+DK,Denmark,2023,H,"Herbicides, haulm destructors and moss killers",2565818,,reported
+DK,Denmark,2023,I,Insecticides and acaricides,32027,,reported
+DK,Denmark,2023,M,Molluscicides,7640,,reported
+DK,Denmark,2023,PGR,Plant growth regulators,148043,,reported
+DK,Denmark,2023,ZR,Other plant protection products,13756,,reported
+DK,Denmark,2024,TOTAL,Total,3377920,,reported
+DK,Denmark,2024,F,Fungicides and bactericides,606077,,reported
+DK,Denmark,2024,H,"Herbicides, haulm destructors and moss killers",2579317,,reported
+DK,Denmark,2024,I,Insecticides and acaricides,34483,,reported
+DK,Denmark,2024,M,Molluscicides,36390,,reported
+DK,Denmark,2024,PGR,Plant growth regulators,120960,,reported
+DK,Denmark,2024,ZR,Other plant protection products,693,,reported
+EE,Estonia,2015,TOTAL,Total,,|C,missing_flagged
+EE,Estonia,2015,F,Fungicides and bactericides,109267,,reported
+EE,Estonia,2015,H,"Herbicides, haulm destructors and moss killers",472279,,reported
+EE,Estonia,2015,I,Insecticides and acaricides,,|C,missing_flagged
+EE,Estonia,2015,M,Molluscicides,,|C,missing_flagged
+EE,Estonia,2015,PGR,Plant growth regulators,,|C,missing_flagged
+EE,Estonia,2015,ZR,Other plant protection products,,|C,missing_flagged
+EE,Estonia,2016,TOTAL,Total,,|C,missing_flagged
+EE,Estonia,2016,F,Fungicides and bactericides,104386,,reported
+EE,Estonia,2016,H,"Herbicides, haulm destructors and moss killers",604150,,reported
+EE,Estonia,2016,I,Insecticides and acaricides,,|C,missing_flagged
+EE,Estonia,2016,M,Molluscicides,1248,,reported
+EE,Estonia,2016,PGR,Plant growth regulators,,|C,missing_flagged
+EE,Estonia,2016,ZR,Other plant protection products,,|C,missing_flagged
+EE,Estonia,2017,TOTAL,Total,,|C,missing_flagged
+EE,Estonia,2017,F,Fungicides and bactericides,117032,,reported
+EE,Estonia,2017,H,"Herbicides, haulm destructors and moss killers",462644,,reported
+EE,Estonia,2017,I,Insecticides and acaricides,26102,,reported
+EE,Estonia,2017,M,Molluscicides,,|C,missing_flagged
+EE,Estonia,2017,PGR,Plant growth regulators,94301,,reported
+EE,Estonia,2017,ZR,Other plant protection products,,|C,missing_flagged
+EE,Estonia,2018,TOTAL,Total,,|C,missing_flagged
+EE,Estonia,2018,F,Fungicides and bactericides,106542,,reported
+EE,Estonia,2018,H,"Herbicides, haulm destructors and moss killers",428200,,reported
+EE,Estonia,2018,I,Insecticides and acaricides,28749,,reported
+EE,Estonia,2018,M,Molluscicides,,|C,missing_flagged
+EE,Estonia,2018,PGR,Plant growth regulators,72583,,reported
+EE,Estonia,2018,ZR,Other plant protection products,,|C,missing_flagged
+EE,Estonia,2019,TOTAL,Total,,|C,missing_flagged
+EE,Estonia,2019,F,Fungicides and bactericides,104924,,reported
+EE,Estonia,2019,H,"Herbicides, haulm destructors and moss killers",531268,,reported
+EE,Estonia,2019,I,Insecticides and acaricides,32565,,reported
+EE,Estonia,2019,M,Molluscicides,,|C,missing_flagged
+EE,Estonia,2019,PGR,Plant growth regulators,76397,,reported
+EE,Estonia,2019,ZR,Other plant protection products,,|C,missing_flagged
+EE,Estonia,2020,TOTAL,Total,,|C,missing_flagged
+EE,Estonia,2020,F,Fungicides and bactericides,,|C,missing_flagged
+EE,Estonia,2020,H,"Herbicides, haulm destructors and moss killers",510774,,reported
+EE,Estonia,2020,I,Insecticides and acaricides,16375,,reported
+EE,Estonia,2020,M,Molluscicides,,|C,missing_flagged
+EE,Estonia,2020,PGR,Plant growth regulators,105442,,reported
+EE,Estonia,2020,ZR,Other plant protection products,,|C,missing_flagged
+EE,Estonia,2021,TOTAL,Total,,|C,missing_flagged
+EE,Estonia,2021,F,Fungicides and bactericides,149720,,reported
+EE,Estonia,2021,H,"Herbicides, haulm destructors and moss killers",607328,,reported
+EE,Estonia,2021,I,Insecticides and acaricides,,|C,missing_flagged
+EE,Estonia,2021,M,Molluscicides,,|C,missing_flagged
+EE,Estonia,2021,PGR,Plant growth regulators,120429,,reported
+EE,Estonia,2021,ZR,Other plant protection products,,|C,missing_flagged
+EE,Estonia,2022,TOTAL,Total,777074,,reported
+EE,Estonia,2022,F,Fungicides and bactericides,,|C,missing_flagged
+EE,Estonia,2022,H,"Herbicides, haulm destructors and moss killers",506608,,reported
+EE,Estonia,2022,I,Insecticides and acaricides,,|C,missing_flagged
+EE,Estonia,2022,M,Molluscicides,,|C,missing_flagged
+EE,Estonia,2022,PGR,Plant growth regulators,98782,,reported
+EE,Estonia,2022,ZR,Other plant protection products,,|C,missing_flagged
+EE,Estonia,2023,TOTAL,Total,,|C,missing_flagged
+EE,Estonia,2023,F,Fungicides and bactericides,117659,,reported
+EE,Estonia,2023,H,"Herbicides, haulm destructors and moss killers",516073,,reported
+EE,Estonia,2023,I,Insecticides and acaricides,,|C,missing_flagged
+EE,Estonia,2023,M,Molluscicides,,|C,missing_flagged
+EE,Estonia,2023,PGR,Plant growth regulators,67000,,reported
+EE,Estonia,2023,ZR,Other plant protection products,,|C,missing_flagged
+EE,Estonia,2024,TOTAL,Total,,|C,missing_flagged
+EE,Estonia,2024,F,Fungicides and bactericides,104339,,reported
+EE,Estonia,2024,H,"Herbicides, haulm destructors and moss killers",597441,,reported
+EE,Estonia,2024,I,Insecticides and acaricides,,|C,missing_flagged
+EE,Estonia,2024,M,Molluscicides,,|C,missing_flagged
+EE,Estonia,2024,PGR,Plant growth regulators,64915,,reported
+EE,Estonia,2024,ZR,Other plant protection products,,|C,missing_flagged
+FI,Finland,2015,TOTAL,Total,4009553,,reported
+FI,Finland,2015,F,Fungicides and bactericides,2492860,,reported
+FI,Finland,2015,H,"Herbicides, haulm destructors and moss killers",1376984,,reported
+FI,Finland,2015,I,Insecticides and acaricides,18843,,reported
+FI,Finland,2015,M,Molluscicides,,|C,missing_flagged
+FI,Finland,2015,PGR,Plant growth regulators,102378,,reported
+FI,Finland,2015,ZR,Other plant protection products,,|C,missing_flagged
+FI,Finland,2016,TOTAL,Total,4591602,,reported
+FI,Finland,2016,F,Fungicides and bactericides,3212359,,reported
+FI,Finland,2016,H,"Herbicides, haulm destructors and moss killers",1264470,,reported
+FI,Finland,2016,I,Insecticides and acaricides,18405,,reported
+FI,Finland,2016,M,Molluscicides,1299,,reported
+FI,Finland,2016,PGR,Plant growth regulators,79191,,reported
+FI,Finland,2016,ZR,Other plant protection products,15878,,reported
+FI,Finland,2017,TOTAL,Total,4365909,,reported
+FI,Finland,2017,F,Fungicides and bactericides,3227750,,reported
+FI,Finland,2017,H,"Herbicides, haulm destructors and moss killers",1006413,,reported
+FI,Finland,2017,I,Insecticides and acaricides,24998,,reported
+FI,Finland,2017,M,Molluscicides,1022,,reported
+FI,Finland,2017,PGR,Plant growth regulators,92763,,reported
+FI,Finland,2017,ZR,Other plant protection products,12963,,reported
+FI,Finland,2018,TOTAL,Total,4901621,,reported
+FI,Finland,2018,F,Fungicides and bactericides,3814408,,reported
+FI,Finland,2018,H,"Herbicides, haulm destructors and moss killers",982359,,reported
+FI,Finland,2018,I,Insecticides and acaricides,20947,,reported
+FI,Finland,2018,M,Molluscicides,1080,,reported
+FI,Finland,2018,PGR,Plant growth regulators,68421,,reported
+FI,Finland,2018,ZR,Other plant protection products,14406,,reported
+FI,Finland,2019,TOTAL,Total,4034153,,reported
+FI,Finland,2019,F,Fungicides and bactericides,2831862,,reported
+FI,Finland,2019,H,"Herbicides, haulm destructors and moss killers",1106760,,reported
+FI,Finland,2019,I,Insecticides and acaricides,23190,,reported
+FI,Finland,2019,M,Molluscicides,328,,reported
+FI,Finland,2019,PGR,Plant growth regulators,56447,,reported
+FI,Finland,2019,ZR,Other plant protection products,15566,,reported
+FI,Finland,2020,TOTAL,Total,4916941,,reported
+FI,Finland,2020,F,Fungicides and bactericides,3698298,,reported
+FI,Finland,2020,H,"Herbicides, haulm destructors and moss killers",1154997,,reported
+FI,Finland,2020,I,Insecticides and acaricides,11666,,reported
+FI,Finland,2020,M,Molluscicides,911,,reported
+FI,Finland,2020,PGR,Plant growth regulators,39225,,reported
+FI,Finland,2020,ZR,Other plant protection products,11844,,reported
+FI,Finland,2021,TOTAL,Total,4099762,,reported
+FI,Finland,2021,F,Fungicides and bactericides,2938298,,reported
+FI,Finland,2021,H,"Herbicides, haulm destructors and moss killers",1083626,,reported
+FI,Finland,2021,I,Insecticides and acaricides,14085,,reported
+FI,Finland,2021,M,Molluscicides,1740,,reported
+FI,Finland,2021,PGR,Plant growth regulators,49345,,reported
+FI,Finland,2021,ZR,Other plant protection products,12669,,reported
+FI,Finland,2022,TOTAL,Total,3327273,,reported
+FI,Finland,2022,F,Fungicides and bactericides,1986926,,reported
+FI,Finland,2022,H,"Herbicides, haulm destructors and moss killers",1251269,,reported
+FI,Finland,2022,I,Insecticides and acaricides,17678,,reported
+FI,Finland,2022,M,Molluscicides,1253,,reported
+FI,Finland,2022,PGR,Plant growth regulators,55200,,reported
+FI,Finland,2022,ZR,Other plant protection products,14947,,reported
+FI,Finland,2023,TOTAL,Total,3251065,,reported
+FI,Finland,2023,F,Fungicides and bactericides,2237239,,reported
+FI,Finland,2023,H,"Herbicides, haulm destructors and moss killers",954422,,reported
+FI,Finland,2023,I,Insecticides and acaricides,11765,,reported
+FI,Finland,2023,M,Molluscicides,938,,reported
+FI,Finland,2023,PGR,Plant growth regulators,40738,,reported
+FI,Finland,2023,ZR,Other plant protection products,5963,,reported
+FI,Finland,2024,TOTAL,Total,3413762,,reported
+FI,Finland,2024,F,Fungicides and bactericides,2202363,,reported
+FI,Finland,2024,H,"Herbicides, haulm destructors and moss killers",1157251,,reported
+FI,Finland,2024,I,Insecticides and acaricides,13072,,reported
+FI,Finland,2024,M,Molluscicides,826,,reported
+FI,Finland,2024,PGR,Plant growth regulators,32844,,reported
+FI,Finland,2024,ZR,Other plant protection products,7406,,reported
+FR,France,2015,TOTAL,Total,66629333,,reported
+FR,France,2015,F,Fungicides and bactericides,27373707,,reported
+FR,France,2015,H,"Herbicides, haulm destructors and moss killers",30595770,,reported
+FR,France,2015,I,Insecticides and acaricides,2569970,,reported
+FR,France,2015,M,Molluscicides,803175,,reported
+FR,France,2015,PGR,Plant growth regulators,3074936,,reported
+FR,France,2015,ZR,Other plant protection products,2211775,,reported
+FR,France,2016,TOTAL,Total,72076247,,reported
+FR,France,2016,F,Fungicides and bactericides,31971200,,reported
+FR,France,2016,H,"Herbicides, haulm destructors and moss killers",30155584,,reported
+FR,France,2016,I,Insecticides and acaricides,3650742,,reported
+FR,France,2016,M,Molluscicides,818861,,reported
+FR,France,2016,PGR,Plant growth regulators,3184272,,reported
+FR,France,2016,ZR,Other plant protection products,2295588,,reported
+FR,France,2017,TOTAL,Total,70458871,,reported
+FR,France,2017,F,Fungicides and bactericides,29786228,,reported
+FR,France,2017,H,"Herbicides, haulm destructors and moss killers",30252649,,reported
+FR,France,2017,I,Insecticides and acaricides,3785871,,reported
+FR,France,2017,M,Molluscicides,630720,,reported
+FR,France,2017,PGR,Plant growth regulators,3503805,,reported
+FR,France,2017,ZR,Other plant protection products,2499598,,reported
+FR,France,2018,TOTAL,Total,83983125,,reported
+FR,France,2018,F,Fungicides and bactericides,39064721,,reported
+FR,France,2018,H,"Herbicides, haulm destructors and moss killers",34354391,,reported
+FR,France,2018,I,Insecticides and acaricides,4861340,,reported
+FR,France,2018,M,Molluscicides,384755,,reported
+FR,France,2018,PGR,Plant growth regulators,3560807,,reported
+FR,France,2018,ZR,Other plant protection products,1757111,,reported
+FR,France,2019,TOTAL,Total,54303708,,reported
+FR,France,2019,F,Fungicides and bactericides,24483508,,reported
+FR,France,2019,H,"Herbicides, haulm destructors and moss killers",22483780,,reported
+FR,France,2019,I,Insecticides and acaricides,4366791,,reported
+FR,France,2019,M,Molluscicides,278761,,reported
+FR,France,2019,PGR,Plant growth regulators,1786353,,reported
+FR,France,2019,ZR,Other plant protection products,904515,,reported
+FR,France,2020,TOTAL,Total,64789218,,reported
+FR,France,2020,F,Fungicides and bactericides,26030960,,reported
+FR,France,2020,H,"Herbicides, haulm destructors and moss killers",29154050,,reported
+FR,France,2020,I,Insecticides and acaricides,5865208,,reported
+FR,France,2020,M,Molluscicides,413572,,reported
+FR,France,2020,PGR,Plant growth regulators,2076140,,reported
+FR,France,2020,ZR,Other plant protection products,1249289,,reported
+FR,France,2021,TOTAL,Total,70099589,,reported
+FR,France,2021,F,Fungicides and bactericides,29220894,,reported
+FR,France,2021,H,"Herbicides, haulm destructors and moss killers",30280823,,reported
+FR,France,2021,I,Insecticides and acaricides,6275632,,reported
+FR,France,2021,M,Molluscicides,428504,,reported
+FR,France,2021,PGR,Plant growth regulators,2355179,,reported
+FR,France,2021,ZR,Other plant protection products,1538558,,reported
+FR,France,2022,TOTAL,Total,67827652,,reported
+FR,France,2022,F,Fungicides and bactericides,27936826,,reported
+FR,France,2022,H,"Herbicides, haulm destructors and moss killers",29858535,,reported
+FR,France,2022,I,Insecticides and acaricides,6292284,,reported
+FR,France,2022,M,Molluscicides,330240,,reported
+FR,France,2022,PGR,Plant growth regulators,2062505,,reported
+FR,France,2022,ZR,Other plant protection products,1347262,,reported
+FR,France,2023,TOTAL,Total,64683416,,reported
+FR,France,2023,F,Fungicides and bactericides,26154255,,reported
+FR,France,2023,H,"Herbicides, haulm destructors and moss killers",29796162,,reported
+FR,France,2023,I,Insecticides and acaricides,5073048,,reported
+FR,France,2023,M,Molluscicides,420067,,reported
+FR,France,2023,PGR,Plant growth regulators,1968927,,reported
+FR,France,2023,ZR,Other plant protection products,1270956,,reported
+FR,France,2024,TOTAL,Total,69830683,,reported
+FR,France,2024,F,Fungicides and bactericides,31861030,,reported
+FR,France,2024,H,"Herbicides, haulm destructors and moss killers",29076900,,reported
+FR,France,2024,I,Insecticides and acaricides,5050153,,reported
+FR,France,2024,M,Molluscicides,828757,,reported
+FR,France,2024,PGR,Plant growth regulators,1830658,,reported
+FR,France,2024,ZR,Other plant protection products,1183186,,reported
+DE,Germany,2015,TOTAL,Total,47850638,,reported
+DE,Germany,2015,F,Fungicides and bactericides,12817359,,reported
+DE,Germany,2015,H,"Herbicides, haulm destructors and moss killers",16062592,,reported
+DE,Germany,2015,I,Insecticides and acaricides,14874688,,reported
+DE,Germany,2015,M,Molluscicides,265156,,reported
+DE,Germany,2015,PGR,Plant growth regulators,3674437,,reported
+DE,Germany,2015,ZR,Other plant protection products,156406,,reported
+DE,Germany,2016,TOTAL,Total,46889399,,reported
+DE,Germany,2016,F,Fungicides and bactericides,12140888,,reported
+DE,Germany,2016,H,"Herbicides, haulm destructors and moss killers",15038212,,reported
+DE,Germany,2016,I,Insecticides and acaricides,15462331,,reported
+DE,Germany,2016,M,Molluscicides,231767,,reported
+DE,Germany,2016,PGR,Plant growth regulators,3870825,,reported
+DE,Germany,2016,ZR,Other plant protection products,145376,,reported
+DE,Germany,2017,TOTAL,Total,48306978,,reported
+DE,Germany,2017,F,Fungicides and bactericides,13266132,,reported
+DE,Germany,2017,H,"Herbicides, haulm destructors and moss killers",16752409,,reported
+DE,Germany,2017,I,Insecticides and acaricides,14548167,,reported
+DE,Germany,2017,M,Molluscicides,181867,,reported
+DE,Germany,2017,PGR,Plant growth regulators,3381090,,reported
+DE,Germany,2017,ZR,Other plant protection products,177313,,reported
+DE,Germany,2018,TOTAL,Total,44960615,,reported
+DE,Germany,2018,F,Fungicides and bactericides,11681860,,reported
+DE,Germany,2018,H,"Herbicides, haulm destructors and moss killers",14570150,,reported
+DE,Germany,2018,I,Insecticides and acaricides,16235783,,reported
+DE,Germany,2018,M,Molluscicides,153557,,reported
+DE,Germany,2018,PGR,Plant growth regulators,2137861,,reported
+DE,Germany,2018,ZR,Other plant protection products,181404,,reported
+DE,Germany,2019,TOTAL,Total,45180977,,reported
+DE,Germany,2019,F,Fungicides and bactericides,10217437,,reported
+DE,Germany,2019,H,"Herbicides, haulm destructors and moss killers",13945888,,reported
+DE,Germany,2019,I,Insecticides and acaricides,18664578,,reported
+DE,Germany,2019,M,Molluscicides,59458,,reported
+DE,Germany,2019,PGR,Plant growth regulators,2089350,,reported
+DE,Germany,2019,ZR,Other plant protection products,204266,,reported
+DE,Germany,2020,TOTAL,Total,47973603,,reported
+DE,Germany,2020,F,Fungicides and bactericides,9504732,,reported
+DE,Germany,2020,H,"Herbicides, haulm destructors and moss killers",14589317,,reported
+DE,Germany,2020,I,Insecticides and acaricides,21246799,,reported
+DE,Germany,2020,M,Molluscicides,38892,,reported
+DE,Germany,2020,PGR,Plant growth regulators,2232719,,reported
+DE,Germany,2020,ZR,Other plant protection products,361144,,reported
+DE,Germany,2021,TOTAL,Total,48712164,,reported
+DE,Germany,2021,F,Fungicides and bactericides,9692799,,reported
+DE,Germany,2021,H,"Herbicides, haulm destructors and moss killers",16088505,,reported
+DE,Germany,2021,I,Insecticides and acaricides,20574548,,reported
+DE,Germany,2021,M,Molluscicides,114995,,reported
+DE,Germany,2021,PGR,Plant growth regulators,1994555,,reported
+DE,Germany,2021,ZR,Other plant protection products,246762,,reported
+DE,Germany,2022,TOTAL,Total,48169065,,reported
+DE,Germany,2022,F,Fungicides and bactericides,11520646,,reported
+DE,Germany,2022,H,"Herbicides, haulm destructors and moss killers",16812330,,reported
+DE,Germany,2022,I,Insecticides and acaricides,17044981,,reported
+DE,Germany,2022,M,Molluscicides,133870,,reported
+DE,Germany,2022,PGR,Plant growth regulators,2419200,,reported
+DE,Germany,2022,ZR,Other plant protection products,238038,,reported
+DE,Germany,2023,TOTAL,Total,40493902,,reported
+DE,Germany,2023,F,Fungicides and bactericides,9341305,,reported
+DE,Germany,2023,H,"Herbicides, haulm destructors and moss killers",13137973,,reported
+DE,Germany,2023,I,Insecticides and acaricides,15948944,,reported
+DE,Germany,2023,M,Molluscicides,100406,,reported
+DE,Germany,2023,PGR,Plant growth regulators,1771317,,reported
+DE,Germany,2023,ZR,Other plant protection products,193958,,reported
+DE,Germany,2024,TOTAL,Total,45174476,,reported
+DE,Germany,2024,F,Fungicides and bactericides,10729908,,reported
+DE,Germany,2024,H,"Herbicides, haulm destructors and moss killers",14422122,,reported
+DE,Germany,2024,I,Insecticides and acaricides,17427508,,reported
+DE,Germany,2024,M,Molluscicides,197764,,reported
+DE,Germany,2024,PGR,Plant growth regulators,2123502,,reported
+DE,Germany,2024,ZR,Other plant protection products,273672,,reported
+EL,Greece,2015,TOTAL,Total,4179705,,reported
+EL,Greece,2015,F,Fungicides and bactericides,1928684,,reported
+EL,Greece,2015,H,"Herbicides, haulm destructors and moss killers",1315139,,reported
+EL,Greece,2015,I,Insecticides and acaricides,687708,,reported
+EL,Greece,2015,M,Molluscicides,1354,,reported
+EL,Greece,2015,PGR,Plant growth regulators,157248,,reported
+EL,Greece,2015,ZR,Other plant protection products,89572,,reported
+EL,Greece,2016,TOTAL,Total,4706652,,reported
+EL,Greece,2016,F,Fungicides and bactericides,1803566,,reported
+EL,Greece,2016,H,"Herbicides, haulm destructors and moss killers",1744039,,reported
+EL,Greece,2016,I,Insecticides and acaricides,921033,,reported
+EL,Greece,2016,M,Molluscicides,1888,,reported
+EL,Greece,2016,PGR,Plant growth regulators,98615,,reported
+EL,Greece,2016,ZR,Other plant protection products,137511,,reported
+EL,Greece,2017,TOTAL,Total,4523331,,reported
+EL,Greece,2017,F,Fungicides and bactericides,1685867,,reported
+EL,Greece,2017,H,"Herbicides, haulm destructors and moss killers",1673681,,reported
+EL,Greece,2017,I,Insecticides and acaricides,892763,,reported
+EL,Greece,2017,M,Molluscicides,1584,,reported
+EL,Greece,2017,PGR,Plant growth regulators,95336,,reported
+EL,Greece,2017,ZR,Other plant protection products,174100,,reported
+EL,Greece,2018,TOTAL,Total,4860470,,reported
+EL,Greece,2018,F,Fungicides and bactericides,1728709,,reported
+EL,Greece,2018,H,"Herbicides, haulm destructors and moss killers",1833052,,reported
+EL,Greece,2018,I,Insecticides and acaricides,1008807,,reported
+EL,Greece,2018,M,Molluscicides,1743,,reported
+EL,Greece,2018,PGR,Plant growth regulators,119185,,reported
+EL,Greece,2018,ZR,Other plant protection products,168974,,reported
+EL,Greece,2019,TOTAL,Total,4867463,,reported
+EL,Greece,2019,F,Fungicides and bactericides,1755818,,reported
+EL,Greece,2019,H,"Herbicides, haulm destructors and moss killers",1830175,,reported
+EL,Greece,2019,I,Insecticides and acaricides,964556,,reported
+EL,Greece,2019,M,Molluscicides,2140,,reported
+EL,Greece,2019,PGR,Plant growth regulators,133748,,reported
+EL,Greece,2019,ZR,Other plant protection products,181026,,reported
+EL,Greece,2020,TOTAL,Total,4901423,,reported
+EL,Greece,2020,F,Fungicides and bactericides,1801712,,reported
+EL,Greece,2020,H,"Herbicides, haulm destructors and moss killers",1910455,,reported
+EL,Greece,2020,I,Insecticides and acaricides,860835,,reported
+EL,Greece,2020,M,Molluscicides,1932,,reported
+EL,Greece,2020,PGR,Plant growth regulators,124572,,reported
+EL,Greece,2020,ZR,Other plant protection products,201917,,reported
+EL,Greece,2021,TOTAL,Total,4711803,,reported
+EL,Greece,2021,F,Fungicides and bactericides,1651407,,reported
+EL,Greece,2021,H,"Herbicides, haulm destructors and moss killers",1877535,,reported
+EL,Greece,2021,I,Insecticides and acaricides,803789,,reported
+EL,Greece,2021,M,Molluscicides,1745,,reported
+EL,Greece,2021,PGR,Plant growth regulators,146637,,reported
+EL,Greece,2021,ZR,Other plant protection products,230690,,reported
+EL,Greece,2022,TOTAL,Total,3988154,,reported
+EL,Greece,2022,F,Fungicides and bactericides,1331817,,reported
+EL,Greece,2022,H,"Herbicides, haulm destructors and moss killers",1482736,,reported
+EL,Greece,2022,I,Insecticides and acaricides,749344,,reported
+EL,Greece,2022,M,Molluscicides,1729,,reported
+EL,Greece,2022,PGR,Plant growth regulators,164281,,reported
+EL,Greece,2022,ZR,Other plant protection products,258247,,reported
+EL,Greece,2023,TOTAL,Total,4216566,,reported
+EL,Greece,2023,F,Fungicides and bactericides,1413588,,reported
+EL,Greece,2023,H,"Herbicides, haulm destructors and moss killers",1623954,,reported
+EL,Greece,2023,I,Insecticides and acaricides,755018,,reported
+EL,Greece,2023,M,Molluscicides,2002,,reported
+EL,Greece,2023,PGR,Plant growth regulators,167388,,reported
+EL,Greece,2023,ZR,Other plant protection products,254616,,reported
+EL,Greece,2024,TOTAL,Total,4207643,,reported
+EL,Greece,2024,F,Fungicides and bactericides,1348139,,reported
+EL,Greece,2024,H,"Herbicides, haulm destructors and moss killers",1619077,,reported
+EL,Greece,2024,I,Insecticides and acaricides,751099,,reported
+EL,Greece,2024,M,Molluscicides,1671,,reported
+EL,Greece,2024,PGR,Plant growth regulators,193666,,reported
+EL,Greece,2024,ZR,Other plant protection products,293991,,reported
+HU,Hungary,2015,TOTAL,Total,9489182,,reported
+HU,Hungary,2015,F,Fungicides and bactericides,3782149,,reported
+HU,Hungary,2015,H,"Herbicides, haulm destructors and moss killers",4270181,,reported
+HU,Hungary,2015,I,Insecticides and acaricides,911022,,reported
+HU,Hungary,2015,M,Molluscicides,,|C,missing_flagged
+HU,Hungary,2015,PGR,Plant growth regulators,,|C,missing_flagged
+HU,Hungary,2015,ZR,Other plant protection products,231498,,reported
+HU,Hungary,2016,TOTAL,Total,9763859,,reported
+HU,Hungary,2016,F,Fungicides and bactericides,3835024,,reported
+HU,Hungary,2016,H,"Herbicides, haulm destructors and moss killers",4580315,,reported
+HU,Hungary,2016,I,Insecticides and acaricides,841828,,reported
+HU,Hungary,2016,M,Molluscicides,5602,,reported
+HU,Hungary,2016,PGR,Plant growth regulators,191819,,reported
+HU,Hungary,2016,ZR,Other plant protection products,309271,,reported
+HU,Hungary,2017,TOTAL,Total,9754223,,reported
+HU,Hungary,2017,F,Fungicides and bactericides,4170518,,reported
+HU,Hungary,2017,H,"Herbicides, haulm destructors and moss killers",4269854,,reported
+HU,Hungary,2017,I,Insecticides and acaricides,859884,,reported
+HU,Hungary,2017,M,Molluscicides,2162,,reported
+HU,Hungary,2017,PGR,Plant growth regulators,203047,,reported
+HU,Hungary,2017,ZR,Other plant protection products,248758,,reported
+HU,Hungary,2018,TOTAL,Total,8535054,,reported
+HU,Hungary,2018,F,Fungicides and bactericides,3535072,,reported
+HU,Hungary,2018,H,"Herbicides, haulm destructors and moss killers",3824089,,reported
+HU,Hungary,2018,I,Insecticides and acaricides,787295,,reported
+HU,Hungary,2018,M,Molluscicides,593,,reported
+HU,Hungary,2018,PGR,Plant growth regulators,169058,,reported
+HU,Hungary,2018,ZR,Other plant protection products,218947,,reported
+HU,Hungary,2019,TOTAL,Total,7814977,,reported
+HU,Hungary,2019,F,Fungicides and bactericides,2796084,,reported
+HU,Hungary,2019,H,"Herbicides, haulm destructors and moss killers",3905683,,reported
+HU,Hungary,2019,I,Insecticides and acaricides,690025,,reported
+HU,Hungary,2019,M,Molluscicides,1450,,reported
+HU,Hungary,2019,PGR,Plant growth regulators,178642,,reported
+HU,Hungary,2019,ZR,Other plant protection products,243093,,reported
+HU,Hungary,2020,TOTAL,Total,8679090,,reported
+HU,Hungary,2020,F,Fungicides and bactericides,3371876,,reported
+HU,Hungary,2020,H,"Herbicides, haulm destructors and moss killers",4264633,,reported
+HU,Hungary,2020,I,Insecticides and acaricides,582594,,reported
+HU,Hungary,2020,M,Molluscicides,2609,,reported
+HU,Hungary,2020,PGR,Plant growth regulators,189606,,reported
+HU,Hungary,2020,ZR,Other plant protection products,267772,,reported
+HU,Hungary,2021,TOTAL,Total,8878589,,reported
+HU,Hungary,2021,F,Fungicides and bactericides,3510104,,reported
+HU,Hungary,2021,H,"Herbicides, haulm destructors and moss killers",4358077,,reported
+HU,Hungary,2021,I,Insecticides and acaricides,585555,,reported
+HU,Hungary,2021,M,Molluscicides,,|C,missing_flagged
+HU,Hungary,2021,PGR,Plant growth regulators,136603,,reported
+HU,Hungary,2021,ZR,Other plant protection products,,|C,missing_flagged
+HU,Hungary,2022,TOTAL,Total,8578155,,reported
+HU,Hungary,2022,F,Fungicides and bactericides,2889901,,reported
+HU,Hungary,2022,H,"Herbicides, haulm destructors and moss killers",4617823,,reported
+HU,Hungary,2022,I,Insecticides and acaricides,570913,,reported
+HU,Hungary,2022,M,Molluscicides,1888,,reported
+HU,Hungary,2022,PGR,Plant growth regulators,143069,,reported
+HU,Hungary,2022,ZR,Other plant protection products,354561,,reported
+HU,Hungary,2023,TOTAL,Total,6442992,,reported
+HU,Hungary,2023,F,Fungicides and bactericides,2307739,,reported
+HU,Hungary,2023,H,"Herbicides, haulm destructors and moss killers",3273166,,reported
+HU,Hungary,2023,I,Insecticides and acaricides,485294,,reported
+HU,Hungary,2023,M,Molluscicides,242,,reported
+HU,Hungary,2023,PGR,Plant growth regulators,167353,,reported
+HU,Hungary,2023,ZR,Other plant protection products,209198,,reported
+HU,Hungary,2024,TOTAL,Total,7411586,,reported
+HU,Hungary,2024,F,Fungicides and bactericides,2511804,,reported
+HU,Hungary,2024,H,"Herbicides, haulm destructors and moss killers",3984370,,reported
+HU,Hungary,2024,I,Insecticides and acaricides,488269,,reported
+HU,Hungary,2024,M,Molluscicides,5450,,reported
+HU,Hungary,2024,PGR,Plant growth regulators,100744,,reported
+HU,Hungary,2024,ZR,Other plant protection products,320950,,reported
+IE,Ireland,2015,TOTAL,Total,3503606,,reported
+IE,Ireland,2015,F,Fungicides and bactericides,687731,,reported
+IE,Ireland,2015,H,"Herbicides, haulm destructors and moss killers",2482278,,reported
+IE,Ireland,2015,I,Insecticides and acaricides,58068,,reported
+IE,Ireland,2015,M,Molluscicides,10198,,reported
+IE,Ireland,2015,PGR,Plant growth regulators,254925,,reported
+IE,Ireland,2015,ZR,Other plant protection products,10406,,reported
+IE,Ireland,2016,TOTAL,Total,3112528,,reported
+IE,Ireland,2016,F,Fungicides and bactericides,596570,,reported
+IE,Ireland,2016,H,"Herbicides, haulm destructors and moss killers",2243469,,reported
+IE,Ireland,2016,I,Insecticides and acaricides,32759,,reported
+IE,Ireland,2016,M,Molluscicides,14389,,reported
+IE,Ireland,2016,PGR,Plant growth regulators,216270,,reported
+IE,Ireland,2016,ZR,Other plant protection products,9071,,reported
+IE,Ireland,2017,TOTAL,Total,2942016,,reported
+IE,Ireland,2017,F,Fungicides and bactericides,633474,,reported
+IE,Ireland,2017,H,"Herbicides, haulm destructors and moss killers",1916141,,reported
+IE,Ireland,2017,I,Insecticides and acaricides,52821,,reported
+IE,Ireland,2017,M,Molluscicides,14882,,reported
+IE,Ireland,2017,PGR,Plant growth regulators,315894,,reported
+IE,Ireland,2017,ZR,Other plant protection products,8804,,reported
+IE,Ireland,2018,TOTAL,Total,2651359,,reported
+IE,Ireland,2018,F,Fungicides and bactericides,601996,,reported
+IE,Ireland,2018,H,"Herbicides, haulm destructors and moss killers",1833054,,reported
+IE,Ireland,2018,I,Insecticides and acaricides,29244,,reported
+IE,Ireland,2018,M,Molluscicides,9676,,reported
+IE,Ireland,2018,PGR,Plant growth regulators,160504,,reported
+IE,Ireland,2018,ZR,Other plant protection products,16885,,reported
+IE,Ireland,2019,TOTAL,Total,2971772,,reported
+IE,Ireland,2019,F,Fungicides and bactericides,922282,,reported
+IE,Ireland,2019,H,"Herbicides, haulm destructors and moss killers",1844951,,reported
+IE,Ireland,2019,I,Insecticides and acaricides,23000,,reported
+IE,Ireland,2019,M,Molluscicides,7563,,reported
+IE,Ireland,2019,PGR,Plant growth regulators,156734,,reported
+IE,Ireland,2019,ZR,Other plant protection products,17242,,reported
+IE,Ireland,2020,TOTAL,Total,2909819,,reported
+IE,Ireland,2020,F,Fungicides and bactericides,440434,,reported
+IE,Ireland,2020,H,"Herbicides, haulm destructors and moss killers",2262447,,reported
+IE,Ireland,2020,I,Insecticides and acaricides,9958,,reported
+IE,Ireland,2020,M,Molluscicides,12231,,reported
+IE,Ireland,2020,PGR,Plant growth regulators,149004,,reported
+IE,Ireland,2020,ZR,Other plant protection products,35745,,reported
+IE,Ireland,2021,TOTAL,Total,3090944,,reported
+IE,Ireland,2021,F,Fungicides and bactericides,422178,,reported
+IE,Ireland,2021,H,"Herbicides, haulm destructors and moss killers",2346132,,reported
+IE,Ireland,2021,I,Insecticides and acaricides,7757,,reported
+IE,Ireland,2021,M,Molluscicides,14352,,reported
+IE,Ireland,2021,PGR,Plant growth regulators,280210,,reported
+IE,Ireland,2021,ZR,Other plant protection products,20315,,reported
+IE,Ireland,2022,TOTAL,Total,2719588,,reported
+IE,Ireland,2022,F,Fungicides and bactericides,477466,,reported
+IE,Ireland,2022,H,"Herbicides, haulm destructors and moss killers",1862708,,reported
+IE,Ireland,2022,I,Insecticides and acaricides,7332,,reported
+IE,Ireland,2022,M,Molluscicides,16044,,reported
+IE,Ireland,2022,PGR,Plant growth regulators,336651,,reported
+IE,Ireland,2022,ZR,Other plant protection products,19386,,reported
+IE,Ireland,2023,TOTAL,Total,2273967,,reported
+IE,Ireland,2023,F,Fungicides and bactericides,403424,,reported
+IE,Ireland,2023,H,"Herbicides, haulm destructors and moss killers",1715622,,reported
+IE,Ireland,2023,I,Insecticides and acaricides,4880,,reported
+IE,Ireland,2023,M,Molluscicides,13380,,reported
+IE,Ireland,2023,PGR,Plant growth regulators,118198,,reported
+IE,Ireland,2023,ZR,Other plant protection products,18463,,reported
+IE,Ireland,2024,TOTAL,Total,2142253,,reported
+IE,Ireland,2024,F,Fungicides and bactericides,321732,,reported
+IE,Ireland,2024,H,"Herbicides, haulm destructors and moss killers",1674655,,reported
+IE,Ireland,2024,I,Insecticides and acaricides,6331,,reported
+IE,Ireland,2024,M,Molluscicides,15831,,reported
+IE,Ireland,2024,PGR,Plant growth regulators,104737,,reported
+IE,Ireland,2024,ZR,Other plant protection products,18967,,reported
+IT,Italy,2015,TOTAL,Total,63084973,,reported
+IT,Italy,2015,F,Fungicides and bactericides,39186665,,reported
+IT,Italy,2015,H,"Herbicides, haulm destructors and moss killers",7950433,,reported
+IT,Italy,2015,I,Insecticides and acaricides,2279343,,reported
+IT,Italy,2015,M,Molluscicides,88485,,reported
+IT,Italy,2015,PGR,Plant growth regulators,179737,,reported
+IT,Italy,2015,ZR,Other plant protection products,13400310,,reported
+IT,Italy,2016,TOTAL,Total,59963868,,reported
+IT,Italy,2016,F,Fungicides and bactericides,36851936,,reported
+IT,Italy,2016,H,"Herbicides, haulm destructors and moss killers",7486496,,reported
+IT,Italy,2016,I,Insecticides and acaricides,2021704,,reported
+IT,Italy,2016,M,Molluscicides,63054,,reported
+IT,Italy,2016,PGR,Plant growth regulators,181113,,reported
+IT,Italy,2016,ZR,Other plant protection products,13359565,,reported
+IT,Italy,2017,TOTAL,Total,56451019,,reported
+IT,Italy,2017,F,Fungicides and bactericides,32686887,,reported
+IT,Italy,2017,H,"Herbicides, haulm destructors and moss killers",7114263,,reported
+IT,Italy,2017,I,Insecticides and acaricides,2725868,,reported
+IT,Italy,2017,M,Molluscicides,37428,,reported
+IT,Italy,2017,PGR,Plant growth regulators,214820,,reported
+IT,Italy,2017,ZR,Other plant protection products,13671753,,reported
+IT,Italy,2018,TOTAL,Total,54038535,,reported
+IT,Italy,2018,F,Fungicides and bactericides,31538590,,reported
+IT,Italy,2018,H,"Herbicides, haulm destructors and moss killers",6880130,,reported
+IT,Italy,2018,I,Insecticides and acaricides,1652991,,reported
+IT,Italy,2018,M,Molluscicides,36483,,reported
+IT,Italy,2018,PGR,Plant growth regulators,474913,,reported
+IT,Italy,2018,ZR,Other plant protection products,13455428,,reported
+IT,Italy,2019,TOTAL,Total,48405281,,reported
+IT,Italy,2019,F,Fungicides and bactericides,24285678,,reported
+IT,Italy,2019,H,"Herbicides, haulm destructors and moss killers",8524270,,reported
+IT,Italy,2019,I,Insecticides and acaricides,1682583,,reported
+IT,Italy,2019,M,Molluscicides,40992,,reported
+IT,Italy,2019,PGR,Plant growth regulators,454789,,reported
+IT,Italy,2019,ZR,Other plant protection products,13416969,,reported
+IT,Italy,2020,TOTAL,Total,56372591,,reported
+IT,Italy,2020,F,Fungicides and bactericides,31644123,,reported
+IT,Italy,2020,H,"Herbicides, haulm destructors and moss killers",9749762,,reported
+IT,Italy,2020,I,Insecticides and acaricides,4705180,b,reported
+IT,Italy,2020,M,Molluscicides,45128,,reported
+IT,Italy,2020,PGR,Plant growth regulators,416353,,reported
+IT,Italy,2020,ZR,Other plant protection products,9812045,b,reported
+IT,Italy,2021,TOTAL,Total,50177305,,reported
+IT,Italy,2021,F,Fungicides and bactericides,31113649,,reported
+IT,Italy,2021,H,"Herbicides, haulm destructors and moss killers",5489069,,reported
+IT,Italy,2021,I,Insecticides and acaricides,4323238,,reported
+IT,Italy,2021,M,Molluscicides,28782,,reported
+IT,Italy,2021,PGR,Plant growth regulators,518595,,reported
+IT,Italy,2021,ZR,Other plant protection products,8703972,,reported
+IT,Italy,2022,TOTAL,Total,44424417,,reported
+IT,Italy,2022,F,Fungicides and bactericides,29183213,,reported
+IT,Italy,2022,H,"Herbicides, haulm destructors and moss killers",4614138,,reported
+IT,Italy,2022,I,Insecticides and acaricides,3892518,,reported
+IT,Italy,2022,M,Molluscicides,21171,,reported
+IT,Italy,2022,PGR,Plant growth regulators,518890,,reported
+IT,Italy,2022,ZR,Other plant protection products,6194487,,reported
+IT,Italy,2023,TOTAL,Total,39571269,,reported
+IT,Italy,2023,F,Fungicides and bactericides,24342471,,reported
+IT,Italy,2023,H,"Herbicides, haulm destructors and moss killers",5198449,,reported
+IT,Italy,2023,I,Insecticides and acaricides,4220564,,reported
+IT,Italy,2023,M,Molluscicides,10962,,reported
+IT,Italy,2023,PGR,Plant growth regulators,505460,,reported
+IT,Italy,2023,ZR,Other plant protection products,5293363,,reported
+IT,Italy,2024,TOTAL,Total,40093897,,reported
+IT,Italy,2024,F,Fungicides and bactericides,23769114,,reported
+IT,Italy,2024,H,"Herbicides, haulm destructors and moss killers",5710448,,reported
+IT,Italy,2024,I,Insecticides and acaricides,4401772,,reported
+IT,Italy,2024,M,Molluscicides,16251,,reported
+IT,Italy,2024,PGR,Plant growth regulators,508539,,reported
+IT,Italy,2024,ZR,Other plant protection products,5687774,,reported
+LV,Latvia,2015,TOTAL,Total,1510124,,reported
+LV,Latvia,2015,F,Fungicides and bactericides,263648,,reported
+LV,Latvia,2015,H,"Herbicides, haulm destructors and moss killers",861076,,reported
+LV,Latvia,2015,I,Insecticides and acaricides,22969,,reported
+LV,Latvia,2015,M,Molluscicides,651,,reported
+LV,Latvia,2015,PGR,Plant growth regulators,357062,,reported
+LV,Latvia,2015,ZR,Other plant protection products,4717,,reported
+LV,Latvia,2016,TOTAL,Total,1724623,,reported
+LV,Latvia,2016,F,Fungicides and bactericides,261967,,reported
+LV,Latvia,2016,H,"Herbicides, haulm destructors and moss killers",986892,,reported
+LV,Latvia,2016,I,Insecticides and acaricides,32190,,reported
+LV,Latvia,2016,M,Molluscicides,1619,,reported
+LV,Latvia,2016,PGR,Plant growth regulators,434697,,reported
+LV,Latvia,2016,ZR,Other plant protection products,7258,,reported
+LV,Latvia,2017,TOTAL,Total,1478432,,reported
+LV,Latvia,2017,F,Fungicides and bactericides,266538,,reported
+LV,Latvia,2017,H,"Herbicides, haulm destructors and moss killers",801179,,reported
+LV,Latvia,2017,I,Insecticides and acaricides,32984,,reported
+LV,Latvia,2017,M,Molluscicides,3495,,reported
+LV,Latvia,2017,PGR,Plant growth regulators,367561,,reported
+LV,Latvia,2017,ZR,Other plant protection products,6675,,reported
+LV,Latvia,2018,TOTAL,Total,1586987,,reported
+LV,Latvia,2018,F,Fungicides and bactericides,212650,,reported
+LV,Latvia,2018,H,"Herbicides, haulm destructors and moss killers",965291,,reported
+LV,Latvia,2018,I,Insecticides and acaricides,35679,,reported
+LV,Latvia,2018,M,Molluscicides,4928,,reported
+LV,Latvia,2018,PGR,Plant growth regulators,354600,,reported
+LV,Latvia,2018,ZR,Other plant protection products,13839,,reported
+LV,Latvia,2019,TOTAL,Total,1650649,,reported
+LV,Latvia,2019,F,Fungicides and bactericides,295355,,reported
+LV,Latvia,2019,H,"Herbicides, haulm destructors and moss killers",972018,,reported
+LV,Latvia,2019,I,Insecticides and acaricides,39368,,reported
+LV,Latvia,2019,M,Molluscicides,4587,,reported
+LV,Latvia,2019,PGR,Plant growth regulators,321194,,reported
+LV,Latvia,2019,ZR,Other plant protection products,18127,,reported
+LV,Latvia,2020,TOTAL,Total,1900410,,reported
+LV,Latvia,2020,F,Fungicides and bactericides,303793,,reported
+LV,Latvia,2020,H,"Herbicides, haulm destructors and moss killers",1167424,,reported
+LV,Latvia,2020,I,Insecticides and acaricides,44008,,reported
+LV,Latvia,2020,M,Molluscicides,5077,,reported
+LV,Latvia,2020,PGR,Plant growth regulators,359823,,reported
+LV,Latvia,2020,ZR,Other plant protection products,20285,,reported
+LV,Latvia,2021,TOTAL,Total,1984426,,reported
+LV,Latvia,2021,F,Fungicides and bactericides,299063,,reported
+LV,Latvia,2021,H,"Herbicides, haulm destructors and moss killers",1188036,,reported
+LV,Latvia,2021,I,Insecticides and acaricides,23723,,reported
+LV,Latvia,2021,M,Molluscicides,7005,,reported
+LV,Latvia,2021,PGR,Plant growth regulators,441038,,reported
+LV,Latvia,2021,ZR,Other plant protection products,25563,,reported
+LV,Latvia,2022,TOTAL,Total,1822854,,reported
+LV,Latvia,2022,F,Fungicides and bactericides,272510,,reported
+LV,Latvia,2022,H,"Herbicides, haulm destructors and moss killers",1087054,,reported
+LV,Latvia,2022,I,Insecticides and acaricides,28998,,reported
+LV,Latvia,2022,M,Molluscicides,,|C,missing_flagged
+LV,Latvia,2022,PGR,Plant growth regulators,403142,,reported
+LV,Latvia,2022,ZR,Other plant protection products,,|C,missing_flagged
+LV,Latvia,2023,TOTAL,Total,1666366,,reported
+LV,Latvia,2023,F,Fungicides and bactericides,205778,,reported
+LV,Latvia,2023,H,"Herbicides, haulm destructors and moss killers",1086642,,reported
+LV,Latvia,2023,I,Insecticides and acaricides,34845,,reported
+LV,Latvia,2023,M,Molluscicides,,|C,missing_flagged
+LV,Latvia,2023,PGR,Plant growth regulators,309839,,reported
+LV,Latvia,2023,ZR,Other plant protection products,,|C,missing_flagged
+LV,Latvia,2024,TOTAL,Total,1812236,,reported
+LV,Latvia,2024,F,Fungicides and bactericides,233676,,reported
+LV,Latvia,2024,H,"Herbicides, haulm destructors and moss killers",1234848,,reported
+LV,Latvia,2024,I,Insecticides and acaricides,36636,,reported
+LV,Latvia,2024,M,Molluscicides,9549,,reported
+LV,Latvia,2024,PGR,Plant growth regulators,282113,,reported
+LV,Latvia,2024,ZR,Other plant protection products,15413,,reported
+LT,Lithuania,2015,TOTAL,Total,2788522,,reported
+LT,Lithuania,2015,F,Fungicides and bactericides,736752,,reported
+LT,Lithuania,2015,H,"Herbicides, haulm destructors and moss killers",1371539,,reported
+LT,Lithuania,2015,I,Insecticides and acaricides,33217,,reported
+LT,Lithuania,2015,M,Molluscicides,,|C,missing_flagged
+LT,Lithuania,2015,PGR,Plant growth regulators,599521,,reported
+LT,Lithuania,2015,ZR,Other plant protection products,,|C,missing_flagged
+LT,Lithuania,2016,TOTAL,Total,3385131,,reported
+LT,Lithuania,2016,F,Fungicides and bactericides,741166,,reported
+LT,Lithuania,2016,H,"Herbicides, haulm destructors and moss killers",1432729,,reported
+LT,Lithuania,2016,I,Insecticides and acaricides,45316,,reported
+LT,Lithuania,2016,M,Molluscicides,,|C,missing_flagged
+LT,Lithuania,2016,PGR,Plant growth regulators,1116932,,reported
+LT,Lithuania,2016,ZR,Other plant protection products,,|C,missing_flagged
+LT,Lithuania,2017,TOTAL,Total,3056462,,reported
+LT,Lithuania,2017,F,Fungicides and bactericides,690115,,reported
+LT,Lithuania,2017,H,"Herbicides, haulm destructors and moss killers",1251548,,reported
+LT,Lithuania,2017,I,Insecticides and acaricides,53837,,reported
+LT,Lithuania,2017,M,Molluscicides,,|C,missing_flagged
+LT,Lithuania,2017,PGR,Plant growth regulators,997963,,reported
+LT,Lithuania,2017,ZR,Other plant protection products,,|C,missing_flagged
+LT,Lithuania,2018,TOTAL,Total,2081622,,reported
+LT,Lithuania,2018,F,Fungicides and bactericides,676667,,reported
+LT,Lithuania,2018,H,"Herbicides, haulm destructors and moss killers",1053599,,reported
+LT,Lithuania,2018,I,Insecticides and acaricides,56622,,reported
+LT,Lithuania,2018,M,Molluscicides,,|C,missing_flagged
+LT,Lithuania,2018,PGR,Plant growth regulators,261698,,reported
+LT,Lithuania,2018,ZR,Other plant protection products,,|C,missing_flagged
+LT,Lithuania,2019,TOTAL,Total,2351995,,reported
+LT,Lithuania,2019,F,Fungicides and bactericides,575042,,reported
+LT,Lithuania,2019,H,"Herbicides, haulm destructors and moss killers",1199217,,reported
+LT,Lithuania,2019,I,Insecticides and acaricides,75768,,reported
+LT,Lithuania,2019,M,Molluscicides,,|C,missing_flagged
+LT,Lithuania,2019,PGR,Plant growth regulators,467569,,reported
+LT,Lithuania,2019,ZR,Other plant protection products,,|C,missing_flagged
+LT,Lithuania,2020,TOTAL,Total,2587217,,reported
+LT,Lithuania,2020,F,Fungicides and bactericides,592648,,reported
+LT,Lithuania,2020,H,"Herbicides, haulm destructors and moss killers",1487050,,reported
+LT,Lithuania,2020,I,Insecticides and acaricides,85720,,reported
+LT,Lithuania,2020,M,Molluscicides,,|C,missing_flagged
+LT,Lithuania,2020,PGR,Plant growth regulators,393344,,reported
+LT,Lithuania,2020,ZR,Other plant protection products,,|C,missing_flagged
+LT,Lithuania,2021,TOTAL,Total,2612899,,reported
+LT,Lithuania,2021,F,Fungicides and bactericides,669288,,reported
+LT,Lithuania,2021,H,"Herbicides, haulm destructors and moss killers",1317260,,reported
+LT,Lithuania,2021,I,Insecticides and acaricides,31062,,reported
+LT,Lithuania,2021,M,Molluscicides,,|C,missing_flagged
+LT,Lithuania,2021,PGR,Plant growth regulators,570373,,reported
+LT,Lithuania,2021,ZR,Other plant protection products,,|C,missing_flagged
+LT,Lithuania,2022,TOTAL,Total,3614062,,reported
+LT,Lithuania,2022,F,Fungicides and bactericides,748058,,reported
+LT,Lithuania,2022,H,"Herbicides, haulm destructors and moss killers",1950842,,reported
+LT,Lithuania,2022,I,Insecticides and acaricides,33049,,reported
+LT,Lithuania,2022,M,Molluscicides,,|C,missing_flagged
+LT,Lithuania,2022,PGR,Plant growth regulators,846590,,reported
+LT,Lithuania,2022,ZR,Other plant protection products,,|C,missing_flagged
+LT,Lithuania,2023,TOTAL,Total,3013441,,reported
+LT,Lithuania,2023,F,Fungicides and bactericides,558109,,reported
+LT,Lithuania,2023,H,"Herbicides, haulm destructors and moss killers",1629066,,reported
+LT,Lithuania,2023,I,Insecticides and acaricides,40364,,reported
+LT,Lithuania,2023,M,Molluscicides,,|C,missing_flagged
+LT,Lithuania,2023,PGR,Plant growth regulators,755387,,reported
+LT,Lithuania,2023,ZR,Other plant protection products,,|C,missing_flagged
+LT,Lithuania,2024,TOTAL,Total,3658203,,reported
+LT,Lithuania,2024,F,Fungicides and bactericides,504537,,reported
+LT,Lithuania,2024,H,"Herbicides, haulm destructors and moss killers",2602270,,reported
+LT,Lithuania,2024,I,Insecticides and acaricides,34807,,reported
+LT,Lithuania,2024,M,Molluscicides,,|C,missing_flagged
+LT,Lithuania,2024,PGR,Plant growth regulators,493379,,reported
+LT,Lithuania,2024,ZR,Other plant protection products,,|C,missing_flagged
+LU,Luxembourg,2015,TOTAL,Total,,,missing_unflagged
+LU,Luxembourg,2015,F,Fungicides and bactericides,,d|C,missing_flagged
+LU,Luxembourg,2015,H,"Herbicides, haulm destructors and moss killers",83354,d,reported
+LU,Luxembourg,2015,I,Insecticides and acaricides,,d|C,missing_flagged
+LU,Luxembourg,2015,M,Molluscicides,1810,d,reported
+LU,Luxembourg,2015,PGR,Plant growth regulators,15046,d,reported
+LU,Luxembourg,2015,ZR,Other plant protection products,,d|C,missing_flagged
+LU,Luxembourg,2016,TOTAL,Total,203383,,reported
+LU,Luxembourg,2016,F,Fungicides and bactericides,,|C,missing_flagged
+LU,Luxembourg,2016,H,"Herbicides, haulm destructors and moss killers",61078,,reported
+LU,Luxembourg,2016,I,Insecticides and acaricides,,|C,missing_flagged
+LU,Luxembourg,2016,M,Molluscicides,1230,,reported
+LU,Luxembourg,2016,PGR,Plant growth regulators,10932,,reported
+LU,Luxembourg,2016,ZR,Other plant protection products,,|C,missing_flagged
+LU,Luxembourg,2017,TOTAL,Total,189759,,reported
+LU,Luxembourg,2017,F,Fungicides and bactericides,,|C,missing_flagged
+LU,Luxembourg,2017,H,"Herbicides, haulm destructors and moss killers",60765,,reported
+LU,Luxembourg,2017,I,Insecticides and acaricides,,|C,missing_flagged
+LU,Luxembourg,2017,M,Molluscicides,429,,reported
+LU,Luxembourg,2017,PGR,Plant growth regulators,7495,,reported
+LU,Luxembourg,2017,ZR,Other plant protection products,,|C,missing_flagged
+LU,Luxembourg,2018,TOTAL,Total,160308,,reported
+LU,Luxembourg,2018,F,Fungicides and bactericides,,|C,missing_flagged
+LU,Luxembourg,2018,H,"Herbicides, haulm destructors and moss killers",54178,,reported
+LU,Luxembourg,2018,I,Insecticides and acaricides,,|C,missing_flagged
+LU,Luxembourg,2018,M,Molluscicides,416,,reported
+LU,Luxembourg,2018,PGR,Plant growth regulators,8366,,reported
+LU,Luxembourg,2018,ZR,Other plant protection products,,|C,missing_flagged
+LU,Luxembourg,2019,TOTAL,Total,143492,,reported
+LU,Luxembourg,2019,F,Fungicides and bactericides,,|C,missing_flagged
+LU,Luxembourg,2019,H,"Herbicides, haulm destructors and moss killers",49073,,reported
+LU,Luxembourg,2019,I,Insecticides and acaricides,,|C,missing_flagged
+LU,Luxembourg,2019,M,Molluscicides,310,,reported
+LU,Luxembourg,2019,PGR,Plant growth regulators,7453,,reported
+LU,Luxembourg,2019,ZR,Other plant protection products,,|C,missing_flagged
+LU,Luxembourg,2020,TOTAL,Total,147015,,reported
+LU,Luxembourg,2020,F,Fungicides and bactericides,,|C,missing_flagged
+LU,Luxembourg,2020,H,"Herbicides, haulm destructors and moss killers",60225,,reported
+LU,Luxembourg,2020,I,Insecticides and acaricides,,|C,missing_flagged
+LU,Luxembourg,2020,M,Molluscicides,194,,reported
+LU,Luxembourg,2020,PGR,Plant growth regulators,3682,,reported
+LU,Luxembourg,2020,ZR,Other plant protection products,,|C,missing_flagged
+LU,Luxembourg,2021,TOTAL,Total,129696,,reported
+LU,Luxembourg,2021,F,Fungicides and bactericides,,|C,missing_flagged
+LU,Luxembourg,2021,H,"Herbicides, haulm destructors and moss killers",42501,,reported
+LU,Luxembourg,2021,I,Insecticides and acaricides,,|C,missing_flagged
+LU,Luxembourg,2021,M,Molluscicides,290,,reported
+LU,Luxembourg,2021,PGR,Plant growth regulators,5086,,reported
+LU,Luxembourg,2021,ZR,Other plant protection products,,|C,missing_flagged
+LU,Luxembourg,2022,TOTAL,Total,117067,,reported
+LU,Luxembourg,2022,F,Fungicides and bactericides,,|C,missing_flagged
+LU,Luxembourg,2022,H,"Herbicides, haulm destructors and moss killers",41750,,reported
+LU,Luxembourg,2022,I,Insecticides and acaricides,,|C,missing_flagged
+LU,Luxembourg,2022,M,Molluscicides,288,,reported
+LU,Luxembourg,2022,PGR,Plant growth regulators,4985,,reported
+LU,Luxembourg,2022,ZR,Other plant protection products,,|C,missing_flagged
+LU,Luxembourg,2023,TOTAL,Total,115844,,reported
+LU,Luxembourg,2023,F,Fungicides and bactericides,,|C,missing_flagged
+LU,Luxembourg,2023,H,"Herbicides, haulm destructors and moss killers",44199,,reported
+LU,Luxembourg,2023,I,Insecticides and acaricides,,|C,missing_flagged
+LU,Luxembourg,2023,M,Molluscicides,416,,reported
+LU,Luxembourg,2023,PGR,Plant growth regulators,4951,,reported
+LU,Luxembourg,2023,ZR,Other plant protection products,,|C,missing_flagged
+LU,Luxembourg,2024,TOTAL,Total,129359,,reported
+LU,Luxembourg,2024,F,Fungicides and bactericides,,|C,missing_flagged
+LU,Luxembourg,2024,H,"Herbicides, haulm destructors and moss killers",44373,,reported
+LU,Luxembourg,2024,I,Insecticides and acaricides,,|C,missing_flagged
+LU,Luxembourg,2024,M,Molluscicides,1111,,reported
+LU,Luxembourg,2024,PGR,Plant growth regulators,3819,,reported
+LU,Luxembourg,2024,ZR,Other plant protection products,1494,,reported
+MT,Malta,2015,TOTAL,Total,,|C,missing_flagged
+MT,Malta,2015,F,Fungicides and bactericides,118644,,reported
+MT,Malta,2015,H,"Herbicides, haulm destructors and moss killers",4748,,reported
+MT,Malta,2015,I,Insecticides and acaricides,4449,,reported
+MT,Malta,2015,M,Molluscicides,699,,reported
+MT,Malta,2015,PGR,Plant growth regulators,0,,reported_zero
+MT,Malta,2015,ZR,Other plant protection products,,|C,missing_flagged
+MT,Malta,2016,TOTAL,Total,115000,,reported
+MT,Malta,2016,F,Fungicides and bactericides,83523,,reported
+MT,Malta,2016,H,"Herbicides, haulm destructors and moss killers",5609,,reported
+MT,Malta,2016,I,Insecticides and acaricides,,|C,missing_flagged
+MT,Malta,2016,M,Molluscicides,412,,reported
+MT,Malta,2016,PGR,Plant growth regulators,0,,reported_zero
+MT,Malta,2016,ZR,Other plant protection products,,|C,missing_flagged
+MT,Malta,2017,TOTAL,Total,,|C,missing_flagged
+MT,Malta,2017,F,Fungicides and bactericides,101943,,reported
+MT,Malta,2017,H,"Herbicides, haulm destructors and moss killers",2244,,reported
+MT,Malta,2017,I,Insecticides and acaricides,3078,,reported
+MT,Malta,2017,M,Molluscicides,235,,reported
+MT,Malta,2017,PGR,Plant growth regulators,0,,reported_zero
+MT,Malta,2017,ZR,Other plant protection products,,|C,missing_flagged
+MT,Malta,2018,TOTAL,Total,,|C,missing_flagged
+MT,Malta,2018,F,Fungicides and bactericides,82509,,reported
+MT,Malta,2018,H,"Herbicides, haulm destructors and moss killers",3247,,reported
+MT,Malta,2018,I,Insecticides and acaricides,3492,,reported
+MT,Malta,2018,M,Molluscicides,753,,reported
+MT,Malta,2018,PGR,Plant growth regulators,0,,reported_zero
+MT,Malta,2018,ZR,Other plant protection products,,|C,missing_flagged
+MT,Malta,2019,TOTAL,Total,,|C,missing_flagged
+MT,Malta,2019,F,Fungicides and bactericides,69779,,reported
+MT,Malta,2019,H,"Herbicides, haulm destructors and moss killers",2234,,reported
+MT,Malta,2019,I,Insecticides and acaricides,2918,,reported
+MT,Malta,2019,M,Molluscicides,670,,reported
+MT,Malta,2019,PGR,Plant growth regulators,0,,reported_zero
+MT,Malta,2019,ZR,Other plant protection products,,|C,missing_flagged
+MT,Malta,2020,TOTAL,Total,,|C,missing_flagged
+MT,Malta,2020,F,Fungicides and bactericides,89777,,reported
+MT,Malta,2020,H,"Herbicides, haulm destructors and moss killers",2899,,reported
+MT,Malta,2020,I,Insecticides and acaricides,2634,,reported
+MT,Malta,2020,M,Molluscicides,513,,reported
+MT,Malta,2020,PGR,Plant growth regulators,0,,reported_zero
+MT,Malta,2020,ZR,Other plant protection products,,|C,missing_flagged
+MT,Malta,2021,TOTAL,Total,108713,,reported
+MT,Malta,2021,F,Fungicides and bactericides,68113,,reported
+MT,Malta,2021,H,"Herbicides, haulm destructors and moss killers",2059,,reported
+MT,Malta,2021,I,Insecticides and acaricides,,|C,missing_flagged
+MT,Malta,2021,M,Molluscicides,586,,reported
+MT,Malta,2021,PGR,Plant growth regulators,0,,reported_zero
+MT,Malta,2021,ZR,Other plant protection products,,|C,missing_flagged
+MT,Malta,2022,TOTAL,Total,101379,,reported
+MT,Malta,2022,F,Fungicides and bactericides,63022,,reported
+MT,Malta,2022,H,"Herbicides, haulm destructors and moss killers",4293,,reported
+MT,Malta,2022,I,Insecticides and acaricides,2667,,reported
+MT,Malta,2022,M,Molluscicides,37,,reported
+MT,Malta,2022,PGR,Plant growth regulators,,|C,missing_flagged
+MT,Malta,2022,ZR,Other plant protection products,,|C,missing_flagged
+MT,Malta,2023,TOTAL,Total,105620,,reported
+MT,Malta,2023,F,Fungicides and bactericides,,|C,missing_flagged
+MT,Malta,2023,H,"Herbicides, haulm destructors and moss killers",2841,,reported
+MT,Malta,2023,I,Insecticides and acaricides,2474,,reported
+MT,Malta,2023,M,Molluscicides,,|C,missing_flagged
+MT,Malta,2023,PGR,Plant growth regulators,0,,reported_zero
+MT,Malta,2023,ZR,Other plant protection products,,|C,missing_flagged
+MT,Malta,2024,TOTAL,Total,110282,,reported
+MT,Malta,2024,F,Fungicides and bactericides,,|C,missing_flagged
+MT,Malta,2024,H,"Herbicides, haulm destructors and moss killers",2664,,reported
+MT,Malta,2024,I,Insecticides and acaricides,3255,,reported
+MT,Malta,2024,M,Molluscicides,95,,reported
+MT,Malta,2024,PGR,Plant growth regulators,0,,reported_zero
+MT,Malta,2024,ZR,Other plant protection products,,|C,missing_flagged
+NL,Netherlands,2015,TOTAL,Total,9957697,,reported
+NL,Netherlands,2015,F,Fungicides and bactericides,4410071,,reported
+NL,Netherlands,2015,H,"Herbicides, haulm destructors and moss killers",2864819,,reported
+NL,Netherlands,2015,I,Insecticides and acaricides,2179912,,reported
+NL,Netherlands,2015,M,Molluscicides,19692,,reported
+NL,Netherlands,2015,PGR,Plant growth regulators,425643,,reported
+NL,Netherlands,2015,ZR,Other plant protection products,57560,,reported
+NL,Netherlands,2016,TOTAL,Total,10764575,,reported
+NL,Netherlands,2016,F,Fungicides and bactericides,4867484,,reported
+NL,Netherlands,2016,H,"Herbicides, haulm destructors and moss killers",2732946,,reported
+NL,Netherlands,2016,I,Insecticides and acaricides,2603093,,reported
+NL,Netherlands,2016,M,Molluscicides,20006,,reported
+NL,Netherlands,2016,PGR,Plant growth regulators,458719,,reported
+NL,Netherlands,2016,ZR,Other plant protection products,82327,,reported
+NL,Netherlands,2017,TOTAL,Total,10549857,,reported
+NL,Netherlands,2017,F,Fungicides and bactericides,4721461,,reported
+NL,Netherlands,2017,H,"Herbicides, haulm destructors and moss killers",2882972,,reported
+NL,Netherlands,2017,I,Insecticides and acaricides,2476494,,reported
+NL,Netherlands,2017,M,Molluscicides,29642,,reported
+NL,Netherlands,2017,PGR,Plant growth regulators,386011,,reported
+NL,Netherlands,2017,ZR,Other plant protection products,53277,,reported
+NL,Netherlands,2018,TOTAL,Total,9366131,,reported
+NL,Netherlands,2018,F,Fungicides and bactericides,4289681,,reported
+NL,Netherlands,2018,H,"Herbicides, haulm destructors and moss killers",2960908,,reported
+NL,Netherlands,2018,I,Insecticides and acaricides,1591333,,reported
+NL,Netherlands,2018,M,Molluscicides,10806,,reported
+NL,Netherlands,2018,PGR,Plant growth regulators,386409,,reported
+NL,Netherlands,2018,ZR,Other plant protection products,126994,,reported
+NL,Netherlands,2019,TOTAL,Total,9198761,,reported
+NL,Netherlands,2019,F,Fungicides and bactericides,3881534,,reported
+NL,Netherlands,2019,H,"Herbicides, haulm destructors and moss killers",2720894,,reported
+NL,Netherlands,2019,I,Insecticides and acaricides,1959010,,reported
+NL,Netherlands,2019,M,Molluscicides,13650,,reported
+NL,Netherlands,2019,PGR,Plant growth regulators,527660,,reported
+NL,Netherlands,2019,ZR,Other plant protection products,96013,,reported
+NL,Netherlands,2020,TOTAL,Total,9866682,,reported
+NL,Netherlands,2020,F,Fungicides and bactericides,3997649,,reported
+NL,Netherlands,2020,H,"Herbicides, haulm destructors and moss killers",2621553,,reported
+NL,Netherlands,2020,I,Insecticides and acaricides,2400384,,reported
+NL,Netherlands,2020,M,Molluscicides,16146,,reported
+NL,Netherlands,2020,PGR,Plant growth regulators,560491,,reported
+NL,Netherlands,2020,ZR,Other plant protection products,270459,,reported
+NL,Netherlands,2021,TOTAL,Total,9346731,,reported
+NL,Netherlands,2021,F,Fungicides and bactericides,3295622,,reported
+NL,Netherlands,2021,H,"Herbicides, haulm destructors and moss killers",2587897,,reported
+NL,Netherlands,2021,I,Insecticides and acaricides,2611112,,reported
+NL,Netherlands,2021,M,Molluscicides,31139,,reported
+NL,Netherlands,2021,PGR,Plant growth regulators,559061,,reported
+NL,Netherlands,2021,ZR,Other plant protection products,261900,,reported
+NL,Netherlands,2022,TOTAL,Total,8732216,,reported
+NL,Netherlands,2022,F,Fungicides and bactericides,2786494,,reported
+NL,Netherlands,2022,H,"Herbicides, haulm destructors and moss killers",2708388,,reported
+NL,Netherlands,2022,I,Insecticides and acaricides,2185264,,reported
+NL,Netherlands,2022,M,Molluscicides,18606,,reported
+NL,Netherlands,2022,PGR,Plant growth regulators,717851,,reported
+NL,Netherlands,2022,ZR,Other plant protection products,315613,,reported
+NL,Netherlands,2023,TOTAL,Total,7262566,,reported
+NL,Netherlands,2023,F,Fungicides and bactericides,2297974,,reported
+NL,Netherlands,2023,H,"Herbicides, haulm destructors and moss killers",2413707,,reported
+NL,Netherlands,2023,I,Insecticides and acaricides,1600947,,reported
+NL,Netherlands,2023,M,Molluscicides,14383,,reported
+NL,Netherlands,2023,PGR,Plant growth regulators,695032,,reported
+NL,Netherlands,2023,ZR,Other plant protection products,240523,,reported
+NL,Netherlands,2024,TOTAL,Total,7792934,,reported
+NL,Netherlands,2024,F,Fungicides and bactericides,3285433,,reported
+NL,Netherlands,2024,H,"Herbicides, haulm destructors and moss killers",2167337,,reported
+NL,Netherlands,2024,I,Insecticides and acaricides,1352708,,reported
+NL,Netherlands,2024,M,Molluscicides,32216,,reported
+NL,Netherlands,2024,PGR,Plant growth regulators,598365,,reported
+NL,Netherlands,2024,ZR,Other plant protection products,356875,,reported
+PL,Poland,2015,TOTAL,Total,,|C,missing_flagged
+PL,Poland,2015,F,Fungicides and bactericides,7742020,,reported
+PL,Poland,2015,H,"Herbicides, haulm destructors and moss killers",12189714,,reported
+PL,Poland,2015,I,Insecticides and acaricides,1537818,,reported
+PL,Poland,2015,M,Molluscicides,,|C,missing_flagged
+PL,Poland,2015,PGR,Plant growth regulators,2158265,,reported
+PL,Poland,2015,ZR,Other plant protection products,367586,,reported
+PL,Poland,2016,TOTAL,Total,,|C,missing_flagged
+PL,Poland,2016,F,Fungicides and bactericides,7534406,,reported
+PL,Poland,2016,H,"Herbicides, haulm destructors and moss killers",12693320,,reported
+PL,Poland,2016,I,Insecticides and acaricides,1481486,,reported
+PL,Poland,2016,M,Molluscicides,,|C,missing_flagged
+PL,Poland,2016,PGR,Plant growth regulators,2180355,,reported
+PL,Poland,2016,ZR,Other plant protection products,562095,,reported
+PL,Poland,2017,TOTAL,Total,25073556,,reported
+PL,Poland,2017,F,Fungicides and bactericides,6927315,,reported
+PL,Poland,2017,H,"Herbicides, haulm destructors and moss killers",13655478,,reported
+PL,Poland,2017,I,Insecticides and acaricides,1819059,,reported
+PL,Poland,2017,M,Molluscicides,7184,,reported
+PL,Poland,2017,PGR,Plant growth regulators,2150454,,reported
+PL,Poland,2017,ZR,Other plant protection products,514066,,reported
+PL,Poland,2018,TOTAL,Total,,|C,missing_flagged
+PL,Poland,2018,F,Fungicides and bactericides,7991707,,reported
+PL,Poland,2018,H,"Herbicides, haulm destructors and moss killers",11370744,,reported
+PL,Poland,2018,I,Insecticides and acaricides,1770071,,reported
+PL,Poland,2018,M,Molluscicides,,|C,missing_flagged
+PL,Poland,2018,PGR,Plant growth regulators,1609030,,reported
+PL,Poland,2018,ZR,Other plant protection products,415015,,reported
+PL,Poland,2019,TOTAL,Total,24253221,,reported
+PL,Poland,2019,F,Fungicides and bactericides,6867376,,reported
+PL,Poland,2019,H,"Herbicides, haulm destructors and moss killers",11705375,,reported
+PL,Poland,2019,I,Insecticides and acaricides,2724266,,reported
+PL,Poland,2019,M,Molluscicides,23612,,reported
+PL,Poland,2019,PGR,Plant growth regulators,2353389,,reported
+PL,Poland,2019,ZR,Other plant protection products,579203,,reported
+PL,Poland,2020,TOTAL,Total,24616368,,reported
+PL,Poland,2020,F,Fungicides and bactericides,9278129,,reported
+PL,Poland,2020,H,"Herbicides, haulm destructors and moss killers",12809348,,reported
+PL,Poland,2020,I,Insecticides and acaricides,618821,,reported
+PL,Poland,2020,M,Molluscicides,29226,,reported
+PL,Poland,2020,PGR,Plant growth regulators,1201374,,reported
+PL,Poland,2020,ZR,Other plant protection products,679470,,reported
+PL,Poland,2021,TOTAL,Total,26949220,,reported
+PL,Poland,2021,F,Fungicides and bactericides,10050855,,reported
+PL,Poland,2021,H,"Herbicides, haulm destructors and moss killers",14348792,,reported
+PL,Poland,2021,I,Insecticides and acaricides,648083,,reported
+PL,Poland,2021,M,Molluscicides,,|C,missing_flagged
+PL,Poland,2021,PGR,Plant growth regulators,1364947,,reported
+PL,Poland,2021,ZR,Other plant protection products,,|C,missing_flagged
+PL,Poland,2022,TOTAL,Total,22299946,,reported
+PL,Poland,2022,F,Fungicides and bactericides,7079846,,reported
+PL,Poland,2022,H,"Herbicides, haulm destructors and moss killers",12238578,,reported
+PL,Poland,2022,I,Insecticides and acaricides,622330,,reported
+PL,Poland,2022,M,Molluscicides,,|C,missing_flagged
+PL,Poland,2022,PGR,Plant growth regulators,1817864,,reported
+PL,Poland,2022,ZR,Other plant protection products,,|C,missing_flagged
+PL,Poland,2023,TOTAL,Total,19963086,,reported
+PL,Poland,2023,F,Fungicides and bactericides,5880742,,reported
+PL,Poland,2023,H,"Herbicides, haulm destructors and moss killers",11366623,,reported
+PL,Poland,2023,I,Insecticides and acaricides,679541,,reported
+PL,Poland,2023,M,Molluscicides,37062,,reported
+PL,Poland,2023,PGR,Plant growth regulators,,|C,missing_flagged
+PL,Poland,2023,ZR,Other plant protection products,,|C,missing_flagged
+PL,Poland,2024,TOTAL,Total,24047433,,reported
+PL,Poland,2024,F,Fungicides and bactericides,8640077,,reported
+PL,Poland,2024,H,"Herbicides, haulm destructors and moss killers",12980010,,reported
+PL,Poland,2024,I,Insecticides and acaricides,758226,,reported
+PL,Poland,2024,M,Molluscicides,46606,,reported
+PL,Poland,2024,PGR,Plant growth regulators,1102016,,reported
+PL,Poland,2024,ZR,Other plant protection products,520499,,reported
+PT,Portugal,2015,TOTAL,Total,10003041,,reported
+PT,Portugal,2015,F,Fungicides and bactericides,5179698,,reported
+PT,Portugal,2015,H,"Herbicides, haulm destructors and moss killers",2122470,,reported
+PT,Portugal,2015,I,Insecticides and acaricides,746523,,reported
+PT,Portugal,2015,M,Molluscicides,30444,,reported
+PT,Portugal,2015,PGR,Plant growth regulators,1151,,reported
+PT,Portugal,2015,ZR,Other plant protection products,1922755,,reported
+PT,Portugal,2016,TOTAL,Total,9772274,,reported
+PT,Portugal,2016,F,Fungicides and bactericides,5473568,,reported
+PT,Portugal,2016,H,"Herbicides, haulm destructors and moss killers",1905180,,reported
+PT,Portugal,2016,I,Insecticides and acaricides,766106,,reported
+PT,Portugal,2016,M,Molluscicides,37767,,reported
+PT,Portugal,2016,PGR,Plant growth regulators,1366,,reported
+PT,Portugal,2016,ZR,Other plant protection products,1588287,,reported
+PT,Portugal,2017,TOTAL,Total,8103158,,reported
+PT,Portugal,2017,F,Fungicides and bactericides,4181275,,reported
+PT,Portugal,2017,H,"Herbicides, haulm destructors and moss killers",1899471,,reported
+PT,Portugal,2017,I,Insecticides and acaricides,877782,,reported
+PT,Portugal,2017,M,Molluscicides,14759,,reported
+PT,Portugal,2017,PGR,Plant growth regulators,5748,,reported
+PT,Portugal,2017,ZR,Other plant protection products,1124123,,reported
+PT,Portugal,2018,TOTAL,Total,8057311,,reported
+PT,Portugal,2018,F,Fungicides and bactericides,4335173,,reported
+PT,Portugal,2018,H,"Herbicides, haulm destructors and moss killers",1938900,,reported
+PT,Portugal,2018,I,Insecticides and acaricides,674521,,reported
+PT,Portugal,2018,M,Molluscicides,10583,,reported
+PT,Portugal,2018,PGR,Plant growth regulators,3462,,reported
+PT,Portugal,2018,ZR,Other plant protection products,1094672,,reported
+PT,Portugal,2019,TOTAL,Total,9865810,,reported
+PT,Portugal,2019,F,Fungicides and bactericides,5767487,,reported
+PT,Portugal,2019,H,"Herbicides, haulm destructors and moss killers",2222363,,reported
+PT,Portugal,2019,I,Insecticides and acaricides,812172,,reported
+PT,Portugal,2019,M,Molluscicides,14039,,reported
+PT,Portugal,2019,PGR,Plant growth regulators,5051,,reported
+PT,Portugal,2019,ZR,Other plant protection products,1044698,,reported
+PT,Portugal,2020,TOTAL,Total,9706261,,reported
+PT,Portugal,2020,F,Fungicides and bactericides,6401932,,reported
+PT,Portugal,2020,H,"Herbicides, haulm destructors and moss killers",2401922,,reported
+PT,Portugal,2020,I,Insecticides and acaricides,416627,,reported
+PT,Portugal,2020,M,Molluscicides,28935,,reported
+PT,Portugal,2020,PGR,Plant growth regulators,8589,,reported
+PT,Portugal,2020,ZR,Other plant protection products,448256,,reported
+PT,Portugal,2021,TOTAL,Total,9583196,,reported
+PT,Portugal,2021,F,Fungicides and bactericides,6260346,,reported
+PT,Portugal,2021,H,"Herbicides, haulm destructors and moss killers",2351707,,reported
+PT,Portugal,2021,I,Insecticides and acaricides,278158,,reported
+PT,Portugal,2021,M,Molluscicides,16975,,reported
+PT,Portugal,2021,PGR,Plant growth regulators,5083,,reported
+PT,Portugal,2021,ZR,Other plant protection products,670927,,reported
+PT,Portugal,2022,TOTAL,Total,9039565,,reported
+PT,Portugal,2022,F,Fungicides and bactericides,5978243,,reported
+PT,Portugal,2022,H,"Herbicides, haulm destructors and moss killers",1905603,,reported
+PT,Portugal,2022,I,Insecticides and acaricides,626142,,reported
+PT,Portugal,2022,M,Molluscicides,18224,,reported
+PT,Portugal,2022,PGR,Plant growth regulators,9524,,reported
+PT,Portugal,2022,ZR,Other plant protection products,501828,,reported
+PT,Portugal,2023,TOTAL,Total,8140456,,reported
+PT,Portugal,2023,F,Fungicides and bactericides,4811681,,reported
+PT,Portugal,2023,H,"Herbicides, haulm destructors and moss killers",1861528,,reported
+PT,Portugal,2023,I,Insecticides and acaricides,643001,,reported
+PT,Portugal,2023,M,Molluscicides,11255,,reported
+PT,Portugal,2023,PGR,Plant growth regulators,8577,,reported
+PT,Portugal,2023,ZR,Other plant protection products,804413,,reported
+PT,Portugal,2024,TOTAL,Total,8358666,,reported
+PT,Portugal,2024,F,Fungicides and bactericides,4401139,,reported
+PT,Portugal,2024,H,"Herbicides, haulm destructors and moss killers",2077585,,reported
+PT,Portugal,2024,I,Insecticides and acaricides,873579,,reported
+PT,Portugal,2024,M,Molluscicides,18821,,reported
+PT,Portugal,2024,PGR,Plant growth regulators,7389,,reported
+PT,Portugal,2024,ZR,Other plant protection products,980153,,reported
+RO,Romania,2015,TOTAL,Total,11483898,,reported
+RO,Romania,2015,F,Fungicides and bactericides,4112061,,reported
+RO,Romania,2015,H,"Herbicides, haulm destructors and moss killers",6353159,,reported
+RO,Romania,2015,I,Insecticides and acaricides,700684,,reported
+RO,Romania,2015,M,Molluscicides,2012,,reported
+RO,Romania,2015,PGR,Plant growth regulators,287289,,reported
+RO,Romania,2015,ZR,Other plant protection products,28693,,reported
+RO,Romania,2016,TOTAL,Total,10812730,,reported
+RO,Romania,2016,F,Fungicides and bactericides,4525812,,reported
+RO,Romania,2016,H,"Herbicides, haulm destructors and moss killers",5066293,,reported
+RO,Romania,2016,I,Insecticides and acaricides,743763,,reported
+RO,Romania,2016,M,Molluscicides,4630,,reported
+RO,Romania,2016,PGR,Plant growth regulators,442947,,reported
+RO,Romania,2016,ZR,Other plant protection products,29285,,reported
+RO,Romania,2017,TOTAL,Total,11548214,,reported
+RO,Romania,2017,F,Fungicides and bactericides,4600276,,reported
+RO,Romania,2017,H,"Herbicides, haulm destructors and moss killers",5486476,,reported
+RO,Romania,2017,I,Insecticides and acaricides,944523,,reported
+RO,Romania,2017,M,Molluscicides,4981,,reported
+RO,Romania,2017,PGR,Plant growth regulators,428404,,reported
+RO,Romania,2017,ZR,Other plant protection products,83554,,reported
+RO,Romania,2018,TOTAL,Total,11107634,,reported
+RO,Romania,2018,F,Fungicides and bactericides,4541509,,reported
+RO,Romania,2018,H,"Herbicides, haulm destructors and moss killers",5187911,,reported
+RO,Romania,2018,I,Insecticides and acaricides,1012398,,reported
+RO,Romania,2018,M,Molluscicides,4829,,reported
+RO,Romania,2018,PGR,Plant growth regulators,313147,,reported
+RO,Romania,2018,ZR,Other plant protection products,47840,,reported
+RO,Romania,2019,TOTAL,Total,9046656,,reported
+RO,Romania,2019,F,Fungicides and bactericides,4020810,,reported
+RO,Romania,2019,H,"Herbicides, haulm destructors and moss killers",4012721,,reported
+RO,Romania,2019,I,Insecticides and acaricides,808700,,reported
+RO,Romania,2019,M,Molluscicides,4263,,reported
+RO,Romania,2019,PGR,Plant growth regulators,68072,,reported
+RO,Romania,2019,ZR,Other plant protection products,132090,,reported
+RO,Romania,2020,TOTAL,Total,8700093,,reported
+RO,Romania,2020,F,Fungicides and bactericides,3877891,,reported
+RO,Romania,2020,H,"Herbicides, haulm destructors and moss killers",4125502,,reported
+RO,Romania,2020,I,Insecticides and acaricides,453939,,reported
+RO,Romania,2020,M,Molluscicides,9304,,reported
+RO,Romania,2020,PGR,Plant growth regulators,121886,,reported
+RO,Romania,2020,ZR,Other plant protection products,111571,,reported
+RO,Romania,2021,TOTAL,Total,8369177,,reported
+RO,Romania,2021,F,Fungicides and bactericides,3808045,,reported
+RO,Romania,2021,H,"Herbicides, haulm destructors and moss killers",3851467,,reported
+RO,Romania,2021,I,Insecticides and acaricides,493056,,reported
+RO,Romania,2021,M,Molluscicides,8545,,reported
+RO,Romania,2021,PGR,Plant growth regulators,82371,,reported
+RO,Romania,2021,ZR,Other plant protection products,125693,,reported
+RO,Romania,2022,TOTAL,Total,7957018,,reported
+RO,Romania,2022,F,Fungicides and bactericides,3116916,,reported
+RO,Romania,2022,H,"Herbicides, haulm destructors and moss killers",4099071,,reported
+RO,Romania,2022,I,Insecticides and acaricides,467514,,reported
+RO,Romania,2022,M,Molluscicides,6280,,reported
+RO,Romania,2022,PGR,Plant growth regulators,119253,,reported
+RO,Romania,2022,ZR,Other plant protection products,147984,,reported
+RO,Romania,2023,TOTAL,Total,9157103,,reported
+RO,Romania,2023,F,Fungicides and bactericides,3239034,,reported
+RO,Romania,2023,H,"Herbicides, haulm destructors and moss killers",5125873,,reported
+RO,Romania,2023,I,Insecticides and acaricides,458560,,reported
+RO,Romania,2023,M,Molluscicides,8130,,reported
+RO,Romania,2023,PGR,Plant growth regulators,132707,,reported
+RO,Romania,2023,ZR,Other plant protection products,192799,,reported
+RO,Romania,2024,TOTAL,Total,8909523,,reported
+RO,Romania,2024,F,Fungicides and bactericides,2803821,,reported
+RO,Romania,2024,H,"Herbicides, haulm destructors and moss killers",4988036,,reported
+RO,Romania,2024,I,Insecticides and acaricides,599987,,reported
+RO,Romania,2024,M,Molluscicides,8764,,reported
+RO,Romania,2024,PGR,Plant growth regulators,138618,,reported
+RO,Romania,2024,ZR,Other plant protection products,370297,,reported
+SK,Slovakia,2015,TOTAL,Total,2243614,,reported
+SK,Slovakia,2015,F,Fungicides and bactericides,620343,,reported
+SK,Slovakia,2015,H,"Herbicides, haulm destructors and moss killers",,|C,missing_flagged
+SK,Slovakia,2015,I,Insecticides and acaricides,118498,,reported
+SK,Slovakia,2015,M,Molluscicides,,|C,missing_flagged
+SK,Slovakia,2015,PGR,Plant growth regulators,205656,,reported
+SK,Slovakia,2015,ZR,Other plant protection products,79222,,reported
+SK,Slovakia,2016,TOTAL,Total,2092560,,reported
+SK,Slovakia,2016,F,Fungicides and bactericides,640143,,reported
+SK,Slovakia,2016,H,"Herbicides, haulm destructors and moss killers",1080278,,reported
+SK,Slovakia,2016,I,Insecticides and acaricides,109875,,reported
+SK,Slovakia,2016,M,Molluscicides,2066,,reported
+SK,Slovakia,2016,PGR,Plant growth regulators,182652,,reported
+SK,Slovakia,2016,ZR,Other plant protection products,77546,,reported
+SK,Slovakia,2017,TOTAL,Total,,|C,missing_flagged
+SK,Slovakia,2017,F,Fungicides and bactericides,685325,,reported
+SK,Slovakia,2017,H,"Herbicides, haulm destructors and moss killers",1105104,,reported
+SK,Slovakia,2017,I,Insecticides and acaricides,138965,,reported
+SK,Slovakia,2017,M,Molluscicides,,|C,missing_flagged
+SK,Slovakia,2017,PGR,Plant growth regulators,201950,,reported
+SK,Slovakia,2017,ZR,Other plant protection products,75329,,reported
+SK,Slovakia,2018,TOTAL,Total,2490217,,reported
+SK,Slovakia,2018,F,Fungicides and bactericides,676108,,reported
+SK,Slovakia,2018,H,"Herbicides, haulm destructors and moss killers",1328923,,reported
+SK,Slovakia,2018,I,Insecticides and acaricides,151264,,reported
+SK,Slovakia,2018,M,Molluscicides,654,,reported
+SK,Slovakia,2018,PGR,Plant growth regulators,268091,,reported
+SK,Slovakia,2018,ZR,Other plant protection products,65177,,reported
+SK,Slovakia,2019,TOTAL,Total,,|C,missing_flagged
+SK,Slovakia,2019,F,Fungicides and bactericides,652509,,reported
+SK,Slovakia,2019,H,"Herbicides, haulm destructors and moss killers",1159510,,reported
+SK,Slovakia,2019,I,Insecticides and acaricides,148628,,reported
+SK,Slovakia,2019,M,Molluscicides,,|C,missing_flagged
+SK,Slovakia,2019,PGR,Plant growth regulators,321897,,reported
+SK,Slovakia,2019,ZR,Other plant protection products,69648,,reported
+SK,Slovakia,2020,TOTAL,Total,,|C,missing_flagged
+SK,Slovakia,2020,F,Fungicides and bactericides,662310,,reported
+SK,Slovakia,2020,H,"Herbicides, haulm destructors and moss killers",1107929,,reported
+SK,Slovakia,2020,I,Insecticides and acaricides,138094,,reported
+SK,Slovakia,2020,M,Molluscicides,,|C,missing_flagged
+SK,Slovakia,2020,PGR,Plant growth regulators,370778,,reported
+SK,Slovakia,2020,ZR,Other plant protection products,51870,,reported
+SK,Slovakia,2021,TOTAL,Total,2278926,,reported
+SK,Slovakia,2021,F,Fungicides and bactericides,634632,,reported
+SK,Slovakia,2021,H,"Herbicides, haulm destructors and moss killers",1186174,,reported
+SK,Slovakia,2021,I,Insecticides and acaricides,66358,,reported
+SK,Slovakia,2021,M,Molluscicides,,|C,missing_flagged
+SK,Slovakia,2021,PGR,Plant growth regulators,317982,,reported
+SK,Slovakia,2021,ZR,Other plant protection products,,|C,missing_flagged
+SK,Slovakia,2022,TOTAL,Total,1985821,,reported
+SK,Slovakia,2022,F,Fungicides and bactericides,498899,,reported
+SK,Slovakia,2022,H,"Herbicides, haulm destructors and moss killers",1156731,,reported
+SK,Slovakia,2022,I,Insecticides and acaricides,83374,,reported
+SK,Slovakia,2022,M,Molluscicides,863,,reported
+SK,Slovakia,2022,PGR,Plant growth regulators,180230,,reported
+SK,Slovakia,2022,ZR,Other plant protection products,65724,,reported
+SK,Slovakia,2023,TOTAL,Total,1835782,,reported
+SK,Slovakia,2023,F,Fungicides and bactericides,503908,,reported
+SK,Slovakia,2023,H,"Herbicides, haulm destructors and moss killers",971478,,reported
+SK,Slovakia,2023,I,Insecticides and acaricides,128582,,reported
+SK,Slovakia,2023,M,Molluscicides,,|C,missing_flagged
+SK,Slovakia,2023,PGR,Plant growth regulators,181464,,reported
+SK,Slovakia,2023,ZR,Other plant protection products,,|C,missing_flagged
+SK,Slovakia,2024,TOTAL,Total,1813576,,reported
+SK,Slovakia,2024,F,Fungicides and bactericides,552985,,reported
+SK,Slovakia,2024,H,"Herbicides, haulm destructors and moss killers",990679,,reported
+SK,Slovakia,2024,I,Insecticides and acaricides,76811,,reported
+SK,Slovakia,2024,M,Molluscicides,,|C,missing_flagged
+SK,Slovakia,2024,PGR,Plant growth regulators,134276,,reported
+SK,Slovakia,2024,ZR,Other plant protection products,,|C,missing_flagged
+SI,Slovenia,2015,TOTAL,Total,1046605,,reported
+SI,Slovenia,2015,F,Fungicides and bactericides,758507,,reported
+SI,Slovenia,2015,H,"Herbicides, haulm destructors and moss killers",224430,,reported
+SI,Slovenia,2015,I,Insecticides and acaricides,38569,,reported
+SI,Slovenia,2015,M,Molluscicides,3297,,reported
+SI,Slovenia,2015,PGR,Plant growth regulators,1437,,reported
+SI,Slovenia,2015,ZR,Other plant protection products,20365,,reported
+SI,Slovenia,2016,TOTAL,Total,1155955,,reported
+SI,Slovenia,2016,F,Fungicides and bactericides,859603,,reported
+SI,Slovenia,2016,H,"Herbicides, haulm destructors and moss killers",246996,,reported
+SI,Slovenia,2016,I,Insecticides and acaricides,40310,,reported
+SI,Slovenia,2016,M,Molluscicides,2555,,reported
+SI,Slovenia,2016,PGR,Plant growth regulators,2815,,reported
+SI,Slovenia,2016,ZR,Other plant protection products,3676,,reported
+SI,Slovenia,2017,TOTAL,Total,1087022,,reported
+SI,Slovenia,2017,F,Fungicides and bactericides,794727,,reported
+SI,Slovenia,2017,H,"Herbicides, haulm destructors and moss killers",235302,,reported
+SI,Slovenia,2017,I,Insecticides and acaricides,50079,,reported
+SI,Slovenia,2017,M,Molluscicides,1046,,reported
+SI,Slovenia,2017,PGR,Plant growth regulators,3670,,reported
+SI,Slovenia,2017,ZR,Other plant protection products,2198,,reported
+SI,Slovenia,2018,TOTAL,Total,1171323,,reported
+SI,Slovenia,2018,F,Fungicides and bactericides,849032,,reported
+SI,Slovenia,2018,H,"Herbicides, haulm destructors and moss killers",256840,,reported
+SI,Slovenia,2018,I,Insecticides and acaricides,54584,,reported
+SI,Slovenia,2018,M,Molluscicides,1595,,reported
+SI,Slovenia,2018,PGR,Plant growth regulators,4826,,reported
+SI,Slovenia,2018,ZR,Other plant protection products,4446,,reported
+SI,Slovenia,2019,TOTAL,Total,973221,,reported
+SI,Slovenia,2019,F,Fungicides and bactericides,751777,,reported
+SI,Slovenia,2019,H,"Herbicides, haulm destructors and moss killers",171761,,reported
+SI,Slovenia,2019,I,Insecticides and acaricides,36298,,reported
+SI,Slovenia,2019,M,Molluscicides,2278,,reported
+SI,Slovenia,2019,PGR,Plant growth regulators,7307,,reported
+SI,Slovenia,2019,ZR,Other plant protection products,3800,,reported
+SI,Slovenia,2020,TOTAL,Total,963765,,reported
+SI,Slovenia,2020,F,Fungicides and bactericides,731011,,reported
+SI,Slovenia,2020,H,"Herbicides, haulm destructors and moss killers",180872,,reported
+SI,Slovenia,2020,I,Insecticides and acaricides,38684,,reported
+SI,Slovenia,2020,M,Molluscicides,1731,,reported
+SI,Slovenia,2020,PGR,Plant growth regulators,7425,,reported
+SI,Slovenia,2020,ZR,Other plant protection products,4042,,reported
+SI,Slovenia,2021,TOTAL,Total,907187,,reported
+SI,Slovenia,2021,F,Fungicides and bactericides,668698,,reported
+SI,Slovenia,2021,H,"Herbicides, haulm destructors and moss killers",170456,,reported
+SI,Slovenia,2021,I,Insecticides and acaricides,47997,,reported
+SI,Slovenia,2021,M,Molluscicides,2659,,reported
+SI,Slovenia,2021,PGR,Plant growth regulators,13795,,reported
+SI,Slovenia,2021,ZR,Other plant protection products,3581,,reported
+SI,Slovenia,2022,TOTAL,Total,825975,,reported
+SI,Slovenia,2022,F,Fungicides and bactericides,628348,,reported
+SI,Slovenia,2022,H,"Herbicides, haulm destructors and moss killers",146367,,reported
+SI,Slovenia,2022,I,Insecticides and acaricides,37913,,reported
+SI,Slovenia,2022,M,Molluscicides,1368,,reported
+SI,Slovenia,2022,PGR,Plant growth regulators,6255,,reported
+SI,Slovenia,2022,ZR,Other plant protection products,5725,,reported
+SI,Slovenia,2023,TOTAL,Total,695013,,reported
+SI,Slovenia,2023,F,Fungicides and bactericides,526053,,reported
+SI,Slovenia,2023,H,"Herbicides, haulm destructors and moss killers",119470,,reported
+SI,Slovenia,2023,I,Insecticides and acaricides,35541,,reported
+SI,Slovenia,2023,M,Molluscicides,2763,,reported
+SI,Slovenia,2023,PGR,Plant growth regulators,5787,,reported
+SI,Slovenia,2023,ZR,Other plant protection products,5399,,reported
+SI,Slovenia,2024,TOTAL,Total,712543,,reported
+SI,Slovenia,2024,F,Fungicides and bactericides,534861,,reported
+SI,Slovenia,2024,H,"Herbicides, haulm destructors and moss killers",118527,,reported
+SI,Slovenia,2024,I,Insecticides and acaricides,46417,,reported
+SI,Slovenia,2024,M,Molluscicides,4277,,reported
+SI,Slovenia,2024,PGR,Plant growth regulators,5234,,reported
+SI,Slovenia,2024,ZR,Other plant protection products,3226,,reported
+ES,Spain,2015,TOTAL,Total,77216754,,reported
+ES,Spain,2015,F,Fungicides and bactericides,36321096,,reported
+ES,Spain,2015,H,"Herbicides, haulm destructors and moss killers",15586625,,reported
+ES,Spain,2015,I,Insecticides and acaricides,6768826,,reported
+ES,Spain,2015,M,Molluscicides,,|C,missing_flagged
+ES,Spain,2015,PGR,Plant growth regulators,,|C,missing_flagged
+ES,Spain,2015,ZR,Other plant protection products,18303026,,reported
+ES,Spain,2016,TOTAL,Total,76940641,,reported
+ES,Spain,2016,F,Fungicides and bactericides,38905110,,reported
+ES,Spain,2016,H,"Herbicides, haulm destructors and moss killers",15224454,,reported
+ES,Spain,2016,I,Insecticides and acaricides,7500979,,reported
+ES,Spain,2016,M,Molluscicides,108423,,reported
+ES,Spain,2016,PGR,Plant growth regulators,151972,,reported
+ES,Spain,2016,ZR,Other plant protection products,15049703,,reported
+ES,Spain,2017,TOTAL,Total,71987324,,reported
+ES,Spain,2017,F,Fungicides and bactericides,37982029,,reported
+ES,Spain,2017,H,"Herbicides, haulm destructors and moss killers",16077356,,reported
+ES,Spain,2017,I,Insecticides and acaricides,6549043,,reported
+ES,Spain,2017,M,Molluscicides,104477,,reported
+ES,Spain,2017,PGR,Plant growth regulators,157373,,reported
+ES,Spain,2017,ZR,Other plant protection products,11117046,,reported
+ES,Spain,2018,TOTAL,Total,73121026,,reported
+ES,Spain,2018,F,Fungicides and bactericides,38067058,,reported
+ES,Spain,2018,H,"Herbicides, haulm destructors and moss killers",16592907,,reported
+ES,Spain,2018,I,Insecticides and acaricides,6488405,,reported
+ES,Spain,2018,M,Molluscicides,,|C,missing_flagged
+ES,Spain,2018,PGR,Plant growth regulators,194854,,reported
+ES,Spain,2018,ZR,Other plant protection products,,|C,missing_flagged
+ES,Spain,2019,TOTAL,Total,75190440,,reported
+ES,Spain,2019,F,Fungicides and bactericides,34073450,,reported
+ES,Spain,2019,H,"Herbicides, haulm destructors and moss killers",17022958,,reported
+ES,Spain,2019,I,Insecticides and acaricides,7636039,,reported
+ES,Spain,2019,M,Molluscicides,88493,,reported
+ES,Spain,2019,PGR,Plant growth regulators,144533,,reported
+ES,Spain,2019,ZR,Other plant protection products,16224967,,reported
+ES,Spain,2020,TOTAL,Total,75774801,,reported
+ES,Spain,2020,F,Fungicides and bactericides,37915957,,reported
+ES,Spain,2020,H,"Herbicides, haulm destructors and moss killers",20199361,,reported
+ES,Spain,2020,I,Insecticides and acaricides,8165124,,reported
+ES,Spain,2020,M,Molluscicides,,|C,missing_flagged
+ES,Spain,2020,PGR,Plant growth regulators,191439,,reported
+ES,Spain,2020,ZR,Other plant protection products,,|C,missing_flagged
+ES,Spain,2021,TOTAL,Total,76173556,,reported
+ES,Spain,2021,F,Fungicides and bactericides,41556377,,reported
+ES,Spain,2021,H,"Herbicides, haulm destructors and moss killers",18388086,,reported
+ES,Spain,2021,I,Insecticides and acaricides,9742890,,reported
+ES,Spain,2021,M,Molluscicides,139430,,reported
+ES,Spain,2021,PGR,Plant growth regulators,240236,,reported
+ES,Spain,2021,ZR,Other plant protection products,6106536,,reported
+ES,Spain,2022,TOTAL,Total,56353178,,reported
+ES,Spain,2022,F,Fungicides and bactericides,32094321,,reported
+ES,Spain,2022,H,"Herbicides, haulm destructors and moss killers",12186178,,reported
+ES,Spain,2022,I,Insecticides and acaricides,9618443,,reported
+ES,Spain,2022,M,Molluscicides,,|C,missing_flagged
+ES,Spain,2022,PGR,Plant growth regulators,,|C,missing_flagged
+ES,Spain,2022,ZR,Other plant protection products,2137754,,reported
+ES,Spain,2023,TOTAL,Total,52906813,,reported
+ES,Spain,2023,F,Fungicides and bactericides,23562467,,reported
+ES,Spain,2023,H,"Herbicides, haulm destructors and moss killers",15130641,,reported
+ES,Spain,2023,I,Insecticides and acaricides,9978492,,reported
+ES,Spain,2023,M,Molluscicides,,|C,missing_flagged
+ES,Spain,2023,PGR,Plant growth regulators,,|C,missing_flagged
+ES,Spain,2023,ZR,Other plant protection products,4052971,,reported
+ES,Spain,2024,TOTAL,Total,59857799,,reported
+ES,Spain,2024,F,Fungicides and bactericides,27495068,,reported
+ES,Spain,2024,H,"Herbicides, haulm destructors and moss killers",17805656,,reported
+ES,Spain,2024,I,Insecticides and acaricides,10955333,,reported
+ES,Spain,2024,M,Molluscicides,,|C,missing_flagged
+ES,Spain,2024,PGR,Plant growth regulators,,|C,missing_flagged
+ES,Spain,2024,ZR,Other plant protection products,3411182,,reported
+SE,Sweden,2015,TOTAL,Total,2321276,,reported
+SE,Sweden,2015,F,Fungicides and bactericides,398169,,reported
+SE,Sweden,2015,H,"Herbicides, haulm destructors and moss killers",1829323,,reported
+SE,Sweden,2015,I,Insecticides and acaricides,29804,,reported
+SE,Sweden,2015,M,Molluscicides,13993,,reported
+SE,Sweden,2015,PGR,Plant growth regulators,29348,,reported
+SE,Sweden,2015,ZR,Other plant protection products,20639,,reported
+SE,Sweden,2016,TOTAL,Total,,|C,missing_flagged
+SE,Sweden,2016,F,Fungicides and bactericides,249029,,reported
+SE,Sweden,2016,H,"Herbicides, haulm destructors and moss killers",1633008,,reported
+SE,Sweden,2016,I,Insecticides and acaricides,27868,,reported
+SE,Sweden,2016,M,Molluscicides,,|C,missing_flagged
+SE,Sweden,2016,PGR,Plant growth regulators,21865,,reported
+SE,Sweden,2016,ZR,Other plant protection products,24009,,reported
+SE,Sweden,2017,TOTAL,Total,,|C,missing_flagged
+SE,Sweden,2017,F,Fungicides and bactericides,264768,,reported
+SE,Sweden,2017,H,"Herbicides, haulm destructors and moss killers",1731236,,reported
+SE,Sweden,2017,I,Insecticides and acaricides,31421,,reported
+SE,Sweden,2017,M,Molluscicides,,|C,missing_flagged
+SE,Sweden,2017,PGR,Plant growth regulators,32418,,reported
+SE,Sweden,2017,ZR,Other plant protection products,,|C,missing_flagged
+SE,Sweden,2018,TOTAL,Total,,|C,missing_flagged
+SE,Sweden,2018,F,Fungicides and bactericides,222579,,reported
+SE,Sweden,2018,H,"Herbicides, haulm destructors and moss killers",1482790,,reported
+SE,Sweden,2018,I,Insecticides and acaricides,93803,,reported
+SE,Sweden,2018,M,Molluscicides,,|C,missing_flagged
+SE,Sweden,2018,PGR,Plant growth regulators,50026,,reported
+SE,Sweden,2018,ZR,Other plant protection products,21502,,reported
+SE,Sweden,2019,TOTAL,Total,1800854,,reported
+SE,Sweden,2019,F,Fungicides and bactericides,164279,,reported
+SE,Sweden,2019,H,"Herbicides, haulm destructors and moss killers",1543585,,reported
+SE,Sweden,2019,I,Insecticides and acaricides,45218,,reported
+SE,Sweden,2019,M,Molluscicides,150,,reported
+SE,Sweden,2019,PGR,Plant growth regulators,34219,,reported
+SE,Sweden,2019,ZR,Other plant protection products,13403,,reported
+SE,Sweden,2020,TOTAL,Total,2047474,,reported
+SE,Sweden,2020,F,Fungicides and bactericides,222207,,reported
+SE,Sweden,2020,H,"Herbicides, haulm destructors and moss killers",1707955,,reported
+SE,Sweden,2020,I,Insecticides and acaricides,32111,,reported
+SE,Sweden,2020,M,Molluscicides,1121,,reported
+SE,Sweden,2020,PGR,Plant growth regulators,63763,,reported
+SE,Sweden,2020,ZR,Other plant protection products,20317,,reported
+SE,Sweden,2021,TOTAL,Total,2137899,,reported
+SE,Sweden,2021,F,Fungicides and bactericides,247041,,reported
+SE,Sweden,2021,H,"Herbicides, haulm destructors and moss killers",1764696,,reported
+SE,Sweden,2021,I,Insecticides and acaricides,34346,,reported
+SE,Sweden,2021,M,Molluscicides,2453,,reported
+SE,Sweden,2021,PGR,Plant growth regulators,69940,,reported
+SE,Sweden,2021,ZR,Other plant protection products,19423,,reported
+SE,Sweden,2022,TOTAL,Total,2338356,,reported
+SE,Sweden,2022,F,Fungicides and bactericides,255099,,reported
+SE,Sweden,2022,H,"Herbicides, haulm destructors and moss killers",1924668,,reported
+SE,Sweden,2022,I,Insecticides and acaricides,29182,,reported
+SE,Sweden,2022,M,Molluscicides,,|C,missing_flagged
+SE,Sweden,2022,PGR,Plant growth regulators,,|C,missing_flagged
+SE,Sweden,2022,ZR,Other plant protection products,17615,,reported
+SE,Sweden,2023,TOTAL,Total,2032994,,reported
+SE,Sweden,2023,F,Fungicides and bactericides,211537,,reported
+SE,Sweden,2023,H,"Herbicides, haulm destructors and moss killers",1694112,,reported
+SE,Sweden,2023,I,Insecticides and acaricides,37920,,reported
+SE,Sweden,2023,M,Molluscicides,,|C,missing_flagged
+SE,Sweden,2023,PGR,Plant growth regulators,,|C,missing_flagged
+SE,Sweden,2023,ZR,Other plant protection products,20359,,reported
+SE,Sweden,2024,TOTAL,Total,2033643,,reported
+SE,Sweden,2024,F,Fungicides and bactericides,220161,,reported
+SE,Sweden,2024,H,"Herbicides, haulm destructors and moss killers",1695889,,reported
+SE,Sweden,2024,I,Insecticides and acaricides,38996,,reported
+SE,Sweden,2024,M,Molluscicides,,|C,missing_flagged
+SE,Sweden,2024,PGR,Plant growth regulators,,|C,missing_flagged
+SE,Sweden,2024,ZR,Other plant protection products,,|C,missing_flagged

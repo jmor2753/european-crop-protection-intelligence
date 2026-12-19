@@ -1,0 +1,17 @@
+{
+  "apro_cpsh1": {
+    "query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?lang=EN&sinceTimePeriod=2015&untilTimePeriod=2024&crops=V2600&crops=V2100&crops=V2200&crops=V4600&crops=F3200&crops=F3300&crops=F3100&crops=I4000&crops=P9100&crops=P9200&crops=S0000&crops=C1100&strucpro=AR_THS_HA&strucpro=HPRD_HUMD_EU_THS_T",
+    "source_updated": "2026-12-16T23:00:00+0100",
+    "sha256": "7e3b3c37734b4756ddf24a4333d8efd069013e059dc0093f4f83d8c54c5fbf59"
+  },
+  "aei_fm_salpest09": {
+    "query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aei_fm_salpest09?lang=EN&sinceTimePeriod=2015&untilTimePeriod=2024",
+    "source_updated": "2026-08-11T23:00:00+0200",
+    "sha256": "f3187e94ca6883823d7ae588944df4b0460b78888189de99b31016b4984d6dd2"
+  },
+  "pulse_classification_check": {
+    "query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?lang=EN&sinceTimePeriod=2024&untilTimePeriod=2025&crops=P9000&crops=P9100&crops=P9200&strucpro=AR_THS_HA",
+    "source_updated": "2026-12-16T23:00:00+0100",
+    "sha256": "862813d6aa550aee5aa98216bc0c929d839fe204f121972bf8b8f4ca70eee14e"
+  }
+}

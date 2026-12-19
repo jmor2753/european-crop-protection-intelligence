@@ -1,0 +1,13 @@
+test_classification_bridge (__main__.Tests.test_classification_bridge) ... ok
+test_coverage_denominator (__main__.Tests.test_coverage_denominator) ... ok
+test_dashboard_payload (__main__.Tests.test_dashboard_payload) ... ok
+test_jsonstat_known (__main__.Tests.test_jsonstat_known) ... ok
+test_keys_and_units (__main__.Tests.test_keys_and_units) ... ok
+test_matched_endpoints (__main__.Tests.test_matched_endpoints) ... ok
+test_sales_separate (__main__.Tests.test_sales_separate) ... ok
+test_zero_and_missing_distinct (__main__.Tests.test_zero_and_missing_distinct) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.702s
+
+OK

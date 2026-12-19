@@ -1,0 +1,1 @@
+Not completed: the installed Playwright package could not locate a Chromium binary; the system chromium wrapper also had no executable behind it. See dashboard_logic_results.txt for the successful dependency-free JavaScript smoke test. Run the browser test locally before external publication.

@@ -1,0 +1,13 @@
+source_system,country_code,source_code,source_label,year,area,unit,source_ref,source_flag
+EUROSTAT,DE,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",2024,27.5,1000 ha,Archived apro_cpsh1 pulse extract; flag=; reported,
+EUROSTAT,DE,P9100,Lentils,2025,0.0,1000 ha,Archived apro_cpsh1 pulse extract; flag=n; reported_small,n
+EUROSTAT,DE,P9200,Chickpeas,2025,0.0,1000 ha,Archived apro_cpsh1 pulse extract; flag=n; reported_small,n
+EUROSTAT,ES,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",2024,299.07,1000 ha,Archived apro_cpsh1 pulse extract; flag=; reported,
+EUROSTAT,ES,P9100,Lentils,2025,32.92,1000 ha,Archived apro_cpsh1 pulse extract; flag=; reported,
+EUROSTAT,ES,P9200,Chickpeas,2025,64.01,1000 ha,Archived apro_cpsh1 pulse extract; flag=; reported,
+EUROSTAT,FR,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",2024,69.23,1000 ha,Archived apro_cpsh1 pulse extract; flag=; reported,
+EUROSTAT,FR,P9100,Lentils,2025,33.88,1000 ha,Archived apro_cpsh1 pulse extract; flag=; reported,
+EUROSTAT,FR,P9200,Chickpeas,2025,27.59,1000 ha,Archived apro_cpsh1 pulse extract; flag=; reported,
+EUROSTAT,IT,P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",2024,20.47,1000 ha,Archived apro_cpsh1 pulse extract; flag=; reported,
+EUROSTAT,IT,P9100,Lentils,2025,5.11,1000 ha,Archived apro_cpsh1 pulse extract; flag=; reported,
+EUROSTAT,IT,P9200,Chickpeas,2025,16.7,1000 ha,Archived apro_cpsh1 pulse extract; flag=; reported,

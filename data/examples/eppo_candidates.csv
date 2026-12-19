@@ -1,0 +1,3 @@
+eurostat_code,eurostat_label,eppo_code,eppo_preferred_taxon,example_aliases,relationship,review_status,source_url,prepared_by
+P9100,Lentils,LENCU,Vicia lens,"Lens culinaris; lentil; lentille; lenteja",candidate taxonomic identifier; production definition needs validation,proposed,https://gd.eppo.int/taxon/LENCU,Dr Juliano Morimoto
+P9200,Chickpeas,CIEAR,Cicer arietinum,"chickpea; pois chiche; garbanzo",candidate taxonomic identifier; production definition needs validation,proposed,https://gd.eppo.int/taxon/CIEAR,Dr Juliano Morimoto

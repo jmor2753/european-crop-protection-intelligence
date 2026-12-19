@@ -1,0 +1,8 @@
+{
+ "years": [2015,2016,2017,2018,2019,2020,2021,2022,2023,2024],
+ "eu27": ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","EL","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"],
+ "crops": ["V2600","V2100","V2200","V4600","F3200","F3300","F3100","I4000","P9100","P9200","S0000","C1100"],
+ "reference_crop":"C1100",
+ "measures":["AR_THS_HA","HPRD_HUMD_EU_THS_T"],
+ "pesticide_categories":["TOTAL","F","H","I","M","PGR","ZR"]
+}

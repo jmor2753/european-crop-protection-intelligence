@@ -1,0 +1,7 @@
+crop_code,crop,year,reported,expected,observed_area_ha,interpretation
+P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",2024,27,27,833140.0,Broad historical group; not equivalent to either constituent crop
+P9000,"Other dry pulses and protein crops n.e.c. (lentils, chickpeas, vetches, etc.)",2025,0,27,,Broad historical group; not equivalent to either constituent crop
+P9100,Lentils,2024,0,27,,Separate crop series; cannot backfill from broad group
+P9100,Lentils,2025,27,27,140270.0,Separate crop series; cannot backfill from broad group
+P9200,Chickpeas,2024,0,27,,Separate crop series; cannot backfill from broad group
+P9200,Chickpeas,2025,27,27,130490.0,Separate crop series; cannot backfill from broad group

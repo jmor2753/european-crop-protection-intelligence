@@ -1,0 +1,29 @@
+test_default (__main__.Checks.test_default) ... ok
+test_strict (__main__.Checks.test_strict) ... ok
+test_ties (__main__.Checks.test_ties) ... ok
+test_weight_extremes (__main__.Checks.test_weight_extremes) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.096s
+
+OK
+Strict: False eligible: 9 audit: [{'code': 'P9100', 'crop': 'Lentils', 'paired': 0}, {'code': 'P9200', 'crop': 'Chickpeas', 'paired': 0}]
+Currants 87.5 1 1 2 100.0 27
+Strawberries 73.75 2 1 8 74.5 27
+Blueberries 57.5 3 1 7 55.0 27
+Asparagus 53.75 4 3 8 22.9 27
+Hops 47.5 5 3 9 20.8 27
+Raspberries 41.25 6 3 7 25.5 26
+Garlic 40.0 7 3 9 3.0 27
+Leeks 27.5 8 3 9 0.4 27
+Celery 21.25 9 4 9 0.0 26
+Strict: True eligible: 9 audit: [{'code': 'P9100', 'crop': 'Lentils', 'paired': 0}, {'code': 'P9200', 'crop': 'Chickpeas', 'paired': 0}]
+Currants 87.5 1 1 2 100.0 27
+Strawberries 73.75 2 1 8 74.5 27
+Blueberries 57.5 3 1 7 55.0 27
+Asparagus 53.75 4 3 8 22.9 27
+Hops 47.5 5 3 9 20.8 27
+Raspberries 41.25 6 3 7 25.5 26
+Garlic 40.0 7 3 9 3.0 27
+Leeks 27.5 8 3 9 0.4 27
+Celery 21.25 9 4 9 0.0 25

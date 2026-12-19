@@ -1,0 +1,1 @@
+PASS: data-driven dashboard rendering logic, initial metrics, filters, missing-data state, sales panel, diagnostic table.
