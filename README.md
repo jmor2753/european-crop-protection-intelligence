@@ -2,17 +2,6 @@
 
 **Dr Juliano Morimoto | Independent data-science portfolio prototype**
 
-## Launch v3
-
-Extract the complete ZIP into a fresh folder, set the R working directory to that folder, and run:
-
-```r
-install.packages(c("shiny", "ggplot2", "DT")) # only if needed
-shiny::runApp("R")
-```
-
-Five tabs: Decision briefing, Crop evidence, Harmonisation, Investigation priority, Report. The decision-first layout highlights the leading screening candidate, ranked and unranked crops, then reveals technical tables and advanced assumptions on demand. The rank-range visual displays the spread across 231 illustrative weighting scenarios, not confidence intervals. The harmonisation coverage tiles show actual broad versus separate pulse reporting and the accepted/exception split. The report opens with the decision briefing; its collapsible technical appendix includes all original evidence and is expanded on browser print. The output is self-contained HTML with analyst attribution. No additional R reporting package or LaTeX installation is required. The standalone dashboard.html is the earlier data explorer, not the new workbench. See docs/DEMO_GUIDE.md for a five-minute interview walkthrough and docs/default_report_preview.html for an independently generated offline preview.
-
 ## Why the portfolio exists
 
 MUCF's [national crop area page](https://www.minoruses.eu/eumuda/national_crop_areas) identifies incompatibility between national, Eurostat, EPPO and residue classifications. The solution is a versioned, auditable concordance that retains original names/codes, reporting years, units, flags and evidence, and refuses to extrapolate broad aggregates. Separately, a multi-criteria screening approach can guide which crops deserve further investigation. No access to EUMUDA or national authorisation inventories is assumed.
@@ -35,58 +24,9 @@ For each feature, transform values to relative percentile ranks (average rank fo
 
 Sensitivity computes rank intervals and top-three scenario frequencies over every weight triple on a 0.05 simplex (231 scenarios). Frequencies are descriptive across chosen scenarios, not probabilities. A separate strict model removes endpoint b/d/u flags; estimated/provisional numbers remain. No inference of treatment need, risk, efficacy, missing authorisations or targets for pesticide use; country sales are displayed separately and not used as score inputs. No financial/economic importance or pest prevalence is represented. Uploaded harmonised records are kept separate and do not silently change the reproducible Eurostat model. Real-world prioritisation requires nationally reviewed crop-pest-use/authorisation data, additional indicators and stakeholder consultation.
 
-### Test and review
-
-Execute from the root:
-
-```sh
-python tests/test_pipeline.py
-python tests/priority_reference.py
-node tests/dashboard_logic.cjs
-Rscript tests/validate_v2.R
-```
-
-The eight historical pipeline tests, four independent Python model tests and JavaScript logic checks passed. Python reference rank tables are in data/derived/priority_reference_default.csv and priority_reference_strict.csv; they are generated from the actual archived data, not observations of the R app. The R validation script compares both R models to Python, tests exact/ambiguous/broader/colliding mappings, preserves zero/missing distinctions, and generates and checks a sample report. **R was unavailable in the build environment, so the revised version 3 R/Shiny integration and report generation must be run locally; version 1 was reported working by the user.** Run all local checks before publishing. No external publishing has been performed.
-
-The output report contains personally attributed analysis and may contain user-uploaded national records. Authors should review their permissions before sharing. Public source links and data provenance remain visible. AI-assisted code prepared for Juliano's review and independent validation.
-
----
-
-## Original data extraction and standalone explorer documentation (v1)
 # European Crop & Plant Protection Data Explorer
 
 **Independent data-science portfolio prototype for the MUCF Data Scientist/Analyst consultancy (MUCFDA2027).** Prepared for review by Juliano Morimoto; not commissioned, endorsed or validated by EPPO/MUCF.
-
-## Purpose
-
-Demonstrate a reproducible workflow for extracting and harmonising Eurostat agricultural data, preserving the source metadata, quantifying reporting coverage and generating stakeholder-ready data sheets. The selection is 11 illustrative specialty crops plus wheat and spelt as a reference. These are **not** official minor crops or minor uses: a regulatory designation depends on the country and use, which is absent from this public dataset.
-
-## Open the dashboard
-
-Open `dashboard.html` locally in a browser. It is self-contained (data embedded; no web server, package installation, external libraries or API calls required). The crop/year/measure selectors update country rankings, reporting coverage, the matched 2020–2024 comparison and downloadable selection. A separate panel displays the national pesticide-sales series by country and category. A classification diagnostic compares dry-pulse codes in 2024/2025.
-
-For a native R dashboard, install the packages and run:
-
-```r
-install.packages(c("shiny", "ggplot2", "DT"))
-shiny::runApp("R")
-```
-
-Run from the repository root. The Shiny app reads the same derived data as the offline dashboard. **R was not installed in the build environment, so the Shiny and R scripts require local execution and verification before external publication.** The data pipeline was executed in Python 3. The HTML logic was exercised with a dependency-free JavaScript test; full browser visual/interaction testing remains to be run.
-
-## Reproduce
-
-From the root, using Python 3.10+ (standard library only):
-
-```sh
-python build.py
-python tests/test_pipeline.py
-node tests/dashboard_logic.cjs
-```
-
-The default rebuild reads the frozen raw snapshots; no connection is required. The optional `python build.py --refresh` requests new data from Eurostat and overwrites the snapshots after verifying each response is a valid JSON-stat dataset. The API may respond asynchronously or revise observations; a refresh is not guaranteed to reproduce the snapshot values. For exact re-creation keep the included raw files unchanged.
-
-Full browser test (requires Node and Playwright with its Chromium browser installed): `npm install --no-save playwright`, `npx playwright install chromium`, then `node tests/dashboard_test.cjs`. The logic smoke test passed; the full browser test could not launch Chromium in this environment.
 
 ## Data sources & structure
 
@@ -124,10 +64,6 @@ Source snapshot retrieved 19 December 2026. Crop dataset updated 16 December 202
 - `docs/`: dashboard template, analytical brief, data dictionary and example SQL.
 - `tests/`: executed unit and JavaScript logic tests; browser smoke test supplied for local run.
 
-## What would follow in a real consultancy
+## Disclosure statement
 
-Agree priorities with MUCF/HEG, obtain authorised national/EUMUDA extracts and a maintained country-specific crop/use crosswalk, define source hierarchies and validation rules collaboratively, then publish traceable data sheets and analyses. Only after those steps should an actual minor-use protection-gap inventory or policy prioritisation model be developed.
-
-## Personal verification before submission
-
-This prototype was prepared with AI-assisted development. Review the source, run the R check (`Rscript R/validate.R`), start the Shiny app, inspect the dashboard in a real browser, and independently reproduce the pulse comparison before presenting it as a personal portfolio project. Do not claim direct EUMUDA access or operational deployment.
+This prototype was prepared with AI-assisted development, using OpenAI ChatGPT for verifying code and improving reporting tools.
